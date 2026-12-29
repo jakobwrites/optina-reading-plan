@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="73" data-default-kathisma="13">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 73</span>
-        <span class="title-rest">John 5 · Hebrews 9-10 · Kathisma 13</span>
+        <span id="day-subtitle" class="title-rest">John 5 · Hebrews 9–10 · Kathisma 13</span>
       </h1>
-      <p class="day-nav"><a href="day-72.html">Day 72</a><a href="index.html">All days</a><a href="day-74.html">Day 74</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-72.html">← Day 72</a><a href="index.html">All days</a><a class="nav-next" href="day-74.html">Day 74 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> John 5</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> John 5</h2>
 <p class="verse"><sup>1</sup> Some time later there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
 <p class="verse"><sup>2</sup> Now there is in Jerusalem near the Sheep Gate a pool with five covered colonnades, which in Hebrew is called Bethesda.</p>
 <p class="verse"><sup>3</sup> On these walkways lay a great number of the sick, the blind, the lame, and the paralyzed.</p>
@@ -94,8 +81,9 @@
 <p class="verse"><sup>45</sup> Do not think that I will accuse you before the Father. Your accuser is Moses, in whom you have put your hope.</p>
 <p class="verse"><sup>46</sup> If you had believed Moses, you would believe Me, because he wrote about Me.</p>
 <p class="verse"><sup>47</sup> But since you do not believe what he wrote, how will you believe what I say?”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Hebrews 9-10</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Hebrews 9–10</h2>
 <h3>Hebrews 9</h3>
 <p class="verse"><sup>1</sup> Now the first covenant had regulations for worship and also an earthly sanctuary.</p>
 <p class="verse"><sup>2</sup> A tabernacle was prepared. In its first room were the lampstand, the table, and the consecrated bread. This was called the Holy Place.</p>
@@ -165,9 +153,36 @@
 <p class="verse"><sup>37</sup> For, “In just a little while, He who is coming will come and will not delay.</p>
 <p class="verse"><sup>38</sup> But My righteous one will live by faith; and if he shrinks back, I will take no pleasure in him.”</p>
 <p class="verse"><sup>39</sup> But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 13 · Psalms 92–101</h2>
-<h3>Psalm 92</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 13 · Psalms 91–100 LXX (Psalms 92–101 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13" selected>Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 92 (LXX 91)</h3>
 <p class="verse"><sup>1</sup> A Psalm. A song for the Sabbath day. It is good to praise the LORD, and to sing praises to Your name, O Most High,</p>
 <p class="verse"><sup>2</sup> to proclaim Your loving devotion in the morning and Your faithfulness at night</p>
 <p class="verse"><sup>3</sup> with the ten-stringed harp and the melody of the lyre.</p>
@@ -183,13 +198,13 @@
 <p class="verse"><sup>13</sup> Planted in the house of the LORD, they will flourish in the courts of our God.</p>
 <p class="verse"><sup>14</sup> In old age they will still bear fruit; healthy and green they will remain,</p>
 <p class="verse"><sup>15</sup> to proclaim, “The LORD is upright; He is my Rock, and in Him there is no unrighteousness.”</p>
-<h3>Psalm 93</h3>
+<h3>Psalm 93 (LXX 92)</h3>
 <p class="verse"><sup>1</sup> The LORD reigns! He is robed in majesty; the LORD has clothed and armed Himself with strength. The world indeed is firmly established; it cannot be moved.</p>
 <p class="verse"><sup>2</sup> Your throne was established long ago; You are from all eternity.</p>
 <p class="verse"><sup>3</sup> The floodwaters have risen, O LORD; the rivers have raised their voice; the seas lift up their pounding waves.</p>
 <p class="verse"><sup>4</sup> Above the roar of many waters—the mighty breakers of the sea—the LORD on high is majestic.</p>
 <p class="verse"><sup>5</sup> Your testimonies are fully confirmed; holiness adorns Your house, O LORD, for all the days to come.</p>
-<h3>Psalm 94</h3>
+<h3>Psalm 94 (LXX 93)</h3>
 <p class="verse"><sup>1</sup> O LORD, God of vengeance, O God of vengeance, shine forth.</p>
 <p class="verse"><sup>2</sup> Rise up, O Judge of the earth; render a reward to the proud.</p>
 <p class="verse"><sup>3</sup> How long will the wicked, O LORD, how long will the wicked exult?</p>
@@ -213,7 +228,7 @@
 <p class="verse"><sup>21</sup> They band together against the righteous and condemn the innocent to death.</p>
 <p class="verse"><sup>22</sup> But the LORD has been my stronghold, and my God is my rock of refuge.</p>
 <p class="verse"><sup>23</sup> He will bring upon them their own iniquity and destroy them for their wickedness. The LORD our God will destroy them.</p>
-<h3>Psalm 95</h3>
+<h3>Psalm 95 (LXX 94)</h3>
 <p class="verse"><sup>1</sup> Come, let us sing for joy to the LORD; let us shout to the Rock of our salvation!</p>
 <p class="verse"><sup>2</sup> Let us enter His presence with thanksgiving; let us make a joyful noise to Him in song.</p>
 <p class="verse"><sup>3</sup> For the LORD is a great God, a great King above all gods.</p>
@@ -225,7 +240,7 @@
 <p class="verse"><sup>9</sup> where your fathers tested and tried Me, though they had seen My work.</p>
 <p class="verse"><sup>10</sup> For forty years I was angry with that generation, and I said, “They are a people whose hearts go astray, and they have not known My ways.”</p>
 <p class="verse"><sup>11</sup> So I swore on oath in My anger, “They shall never enter My rest.”</p>
-<h3>Psalm 96</h3>
+<h3>Psalm 96 (LXX 95)</h3>
 <p class="verse"><sup>1</sup> Sing to the LORD a new song; sing to the LORD, all the earth.</p>
 <p class="verse"><sup>2</sup> Sing to the LORD, bless His name; proclaim His salvation day after day.</p>
 <p class="verse"><sup>3</sup> Declare His glory among the nations, His wonders among all peoples.</p>
@@ -239,7 +254,7 @@
 <p class="verse"><sup>11</sup> Let the heavens be glad and the earth rejoice; let the sea resound, and all that fills it.</p>
 <p class="verse"><sup>12</sup> Let the fields exult, and all that is in them. Then all the trees of the forest will sing for joy</p>
 <p class="verse"><sup>13</sup> before the LORD, for He is coming—He is coming to judge the earth. He will judge the world in righteousness and the peoples in His faithfulness.</p>
-<h3>Psalm 97</h3>
+<h3>Psalm 97 (LXX 96)</h3>
 <p class="verse"><sup>1</sup> The LORD reigns, let the earth rejoice; let the distant shores be glad.</p>
 <p class="verse"><sup>2</sup> Clouds and darkness surround Him; righteousness and justice are His throne’s foundation.</p>
 <p class="verse"><sup>3</sup> Fire goes before Him and consumes His foes on every side.</p>
@@ -252,7 +267,7 @@
 <p class="verse"><sup>10</sup> Hate evil, O you who love the LORD! He preserves the souls of His saints; He delivers them from the hand of the wicked.</p>
 <p class="verse"><sup>11</sup> Light shines on the righteous, gladness on the upright in heart.</p>
 <p class="verse"><sup>12</sup> Rejoice in the LORD, you righteous ones, and praise His holy name.</p>
-<h3>Psalm 98</h3>
+<h3>Psalm 98 (LXX 97)</h3>
 <p class="verse"><sup>1</sup> A Psalm. Sing to the LORD a new song, for He has done wonders; His right hand and holy arm have gained Him the victory.</p>
 <p class="verse"><sup>2</sup> The LORD has proclaimed His salvation and revealed His righteousness to the nations.</p>
 <p class="verse"><sup>3</sup> He has remembered His love and faithfulness to the house of Israel; all the ends of the earth have seen the salvation of our God.</p>
@@ -262,7 +277,7 @@
 <p class="verse"><sup>7</sup> Let the sea resound, and all that fills it, the world, and all who dwell in it.</p>
 <p class="verse"><sup>8</sup> Let the rivers clap their hands, let the mountains sing together for joy</p>
 <p class="verse"><sup>9</sup> before the LORD, for He comes to judge the earth. He will judge the world with righteousness and the peoples with equity.</p>
-<h3>Psalm 99</h3>
+<h3>Psalm 99 (LXX 98)</h3>
 <p class="verse"><sup>1</sup> The LORD reigns; let the nations tremble! He is enthroned above the cherubim; let the earth quake!</p>
 <p class="verse"><sup>2</sup> Great is the LORD in Zion; He is exalted above all the peoples.</p>
 <p class="verse"><sup>3</sup> Let them praise Your great and awesome name—He is holy!</p>
@@ -272,13 +287,13 @@
 <p class="verse"><sup>7</sup> He spoke to them from the pillar of cloud; they kept His decrees and the statutes He gave them.</p>
 <p class="verse"><sup>8</sup> O LORD our God, You answered them. You were a forgiving God to them, yet an avenger of their misdeeds.</p>
 <p class="verse"><sup>9</sup> Exalt the LORD our God and worship at His holy mountain, for the LORD our God is holy.</p>
-<h3>Psalm 100</h3>
+<h3>Psalm 100 (LXX 99)</h3>
 <p class="verse"><sup>1</sup> A Psalm of thanksgiving. Make a joyful noise to the LORD, all the earth.</p>
 <p class="verse"><sup>2</sup> Serve the LORD with gladness; come into His presence with joyful songs.</p>
 <p class="verse"><sup>3</sup> Know that the LORD is God. It is He who made us, and we are His; we are His people, and the sheep of His pasture.</p>
 <p class="verse"><sup>4</sup> Enter His gates with thanksgiving and His courts with praise; give thanks to Him and bless His name.</p>
 <p class="verse"><sup>5</sup> For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations.</p>
-<h3>Psalm 101</h3>
+<h3>Psalm 101 (LXX 100)</h3>
 <p class="verse"><sup>1</sup> A Psalm of David. I will sing of Your loving devotion and justice; to You, O LORD, I will sing praises.</p>
 <p class="verse"><sup>2</sup> I will ponder the way that is blameless—when will You come to me? I will walk in my house with integrity of heart.</p>
 <p class="verse"><sup>3</sup> I will set no worthless thing before my eyes. I hate the work of those who fall away; it shall not cling to me.</p>
@@ -287,40 +302,31 @@
 <p class="verse"><sup>6</sup> My eyes favor the faithful of the land, that they may dwell with me; he who walks in the way of integrity shall minister to me.</p>
 <p class="verse"><sup>7</sup> No one who practices deceit shall dwell in my house; no one who tells lies shall stand in my presence.</p>
 <p class="verse"><sup>8</sup> Every morning I will remove all the wicked of the land, that I may cut off every evildoer from the city of the LORD.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 73</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 73 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-72.html">← Day 72</a><a href="index.html">All days</a><a class="nav-next" href="day-74.html">Day 74 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-73-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

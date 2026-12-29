@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="27" data-default-kathisma="7">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 27</span>
-        <span class="title-rest">Matthew 27 · Romans 4-5 · Kathisma 7</span>
+        <span id="day-subtitle" class="title-rest">Matthew 27 · Romans 4–5 · Kathisma 7</span>
       </h1>
-      <p class="day-nav"><a href="day-26.html">Day 26</a><a href="index.html">All days</a><a href="day-28.html">Day 28</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-26.html">← Day 26</a><a href="index.html">All days</a><a class="nav-next" href="day-28.html">Day 28 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Matthew 27</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Matthew 27</h2>
 <p class="verse"><sup>1</sup> When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death.</p>
 <p class="verse"><sup>2</sup> They bound Him, led Him away, and handed Him over to Pilate the governor.</p>
 <p class="verse"><sup>3</sup> When Judas, who had betrayed Him, saw that Jesus was condemned, he was filled with remorse and returned the thirty pieces of silver to the chief priests and elders.</p>
@@ -113,8 +100,9 @@
 <p class="verse"><sup>64</sup> So give the order that the tomb be secured until the third day. Otherwise, His disciples may come and steal Him away and tell the people He has risen from the dead. And this last deception would be worse than the first.”</p>
 <p class="verse"><sup>65</sup> “You have a guard,” Pilate said. “Go, make the tomb as secure as you know how.”</p>
 <p class="verse"><sup>66</sup> So they went and secured the tomb by sealing the stone and posting the guard.</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Romans 4-5</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Romans 4–5</h2>
 <h3>Romans 4</h3>
 <p class="verse"><sup>1</sup> What then shall we say that Abraham, our forefather according to the flesh, has discovered?</p>
 <p class="verse"><sup>2</sup> If Abraham was indeed justified by works, he had something to boast about, but not before God.</p>
@@ -163,9 +151,36 @@
 <p class="verse"><sup>19</sup> For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous.</p>
 <p class="verse"><sup>20</sup> The law came in so that the trespass would increase; but where sin increased, grace increased all the more,</p>
 <p class="verse"><sup>21</sup> so that, just as sin reigned in death, so also grace might reign through righteousness to bring eternal life through Jesus Christ our Lord.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 7 · Psalms 47–55</h2>
-<h3>Psalm 47</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 7 · Psalms 46–54 LXX (Psalms 47–55 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7" selected>Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 47 (LXX 46)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of the sons of Korah. Clap your hands, all you peoples; shout unto God with a voice of triumph.</p>
 <p class="verse"><sup>2</sup> How awesome is the LORD Most High, the great King over all the earth!</p>
 <p class="verse"><sup>3</sup> He subdues nations beneath us, and peoples under our feet.</p>
@@ -175,7 +190,7 @@
 <p class="verse"><sup>7</sup> For God is King of all the earth; sing to Him a psalm of praise.</p>
 <p class="verse"><sup>8</sup> God reigns over the nations; God is seated on His holy throne.</p>
 <p class="verse"><sup>9</sup> The nobles of the nations have assembled as the people of the God of Abraham; for the shields of the earth belong to God; He is highly exalted.</p>
-<h3>Psalm 48</h3>
+<h3>Psalm 48 (LXX 47)</h3>
 <p class="verse"><sup>1</sup> A song. A Psalm of the sons of Korah. Great is the LORD, and greatly to be praised in the city of our God, His holy mountain.</p>
 <p class="verse"><sup>2</sup> Beautiful in loftiness, the joy of all the earth, like the peaks of Zaphon is Mount Zion, the city of the great King.</p>
 <p class="verse"><sup>3</sup> God is in her citadels; He has shown Himself to be a fortress.</p>
@@ -190,7 +205,7 @@
 <p class="verse"><sup>12</sup> March around Zion, encircle her, count her towers,</p>
 <p class="verse"><sup>13</sup> consider her ramparts, tour her citadels, that you may tell the next generation.</p>
 <p class="verse"><sup>14</sup> For this God is our God forever and ever; He will be our guide even till death.</p>
-<h3>Psalm 49</h3>
+<h3>Psalm 49 (LXX 48)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of the sons of Korah. Hear this, all you peoples; listen, all inhabitants of the world,</p>
 <p class="verse"><sup>2</sup> both low and high, rich and poor alike.</p>
 <p class="verse"><sup>3</sup> My mouth will impart wisdom, and the meditation of my heart will bring understanding.</p>
@@ -211,7 +226,7 @@
 <p class="verse"><sup>18</sup> Though in his lifetime he blesses his soul—and men praise you when you prosper—</p>
 <p class="verse"><sup>19</sup> he will join the generation of his fathers, who will never see the light of day.</p>
 <p class="verse"><sup>20</sup> A man who has riches without understanding is like the beasts that perish.</p>
-<h3>Psalm 50</h3>
+<h3>Psalm 50 (LXX 49)</h3>
 <p class="verse"><sup>1</sup> A Psalm of Asaph. The Mighty One, God the LORD, speaks and summons the earth from where the sun rises to where it sets.</p>
 <p class="verse"><sup>2</sup> From Zion, perfect in beauty, God shines forth.</p>
 <p class="verse"><sup>3</sup> Our God approaches and will not be silent! Consuming fire precedes Him, and a tempest rages around Him.</p>
@@ -235,7 +250,7 @@
 <p class="verse"><sup>21</sup> You have done these things, and I kept silent; you thought I was just like you. But now I rebuke you and accuse you to your face.</p>
 <p class="verse"><sup>22</sup> Now consider this, you who forget God, lest I tear you to pieces, with no one to rescue you:</p>
 <p class="verse"><sup>23</sup> He who sacrifices a thank offering honors Me, and to him who rightly orders his way, I will show the salvation of God.”</p>
-<h3>Psalm 51</h3>
+<h3>Psalm 51 (LXX 50)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. When Nathan the prophet came to him after his adultery with Bathsheba. Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions.</p>
 <p class="verse"><sup>2</sup> Wash me clean of my iniquity and cleanse me from my sin.</p>
 <p class="verse"><sup>3</sup> For I know my transgressions, and my sin is always before me.</p>
@@ -255,7 +270,7 @@
 <p class="verse"><sup>17</sup> The sacrifices of God are a broken spirit; a broken and a contrite heart, O God, You will not despise.</p>
 <p class="verse"><sup>18</sup> In Your good pleasure, cause Zion to prosper; build up the walls of Jerusalem.</p>
 <p class="verse"><sup>19</sup> Then You will delight in righteous sacrifices, in whole burnt offerings; then bulls will be offered on Your altar.</p>
-<h3>Psalm 52</h3>
+<h3>Psalm 52 (LXX 51)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Maskil of David. After Doeg the Edomite went to Saul and told him, “David has gone to the house of Ahimelech.” Why do you boast of evil, O mighty man? The loving devotion of God endures all day long.</p>
 <p class="verse"><sup>2</sup> Your tongue devises destruction like a sharpened razor, O worker of deceit.</p>
 <p class="verse"><sup>3</sup> You love evil more than good, falsehood more than speaking truth. Selah</p>
@@ -265,14 +280,14 @@
 <p class="verse"><sup>7</sup> “Look at the man who did not make God his refuge, but trusted in the abundance of his wealth and strengthened himself by destruction.”</p>
 <p class="verse"><sup>8</sup> But I am like an olive tree flourishing in the house of God; I trust in the loving devotion of God forever and ever.</p>
 <p class="verse"><sup>9</sup> I will praise You forever, because You have done it. I will wait on Your name—for it is good—in the presence of Your saints.</p>
-<h3>Psalm 53</h3>
+<h3>Psalm 53 (LXX 52)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. According to Mahalath. A Maskil of David. The fool says in his heart, “There is no God.” They are corrupt; their ways are vile. There is no one who does good.</p>
 <p class="verse"><sup>2</sup> God looks down from heaven upon the sons of men to see if any understand, if any seek God.</p>
 <p class="verse"><sup>3</sup> All have turned away, they have together become corrupt; there is no one who does good, not even one.</p>
 <p class="verse"><sup>4</sup> Will the workers of iniquity never learn? They devour my people like bread; they refuse to call upon God.</p>
 <p class="verse"><sup>5</sup> There they are, overwhelmed with dread, where there was nothing to fear. For God has scattered the bones of those who besieged you. You put them to shame, for God has despised them.</p>
 <p class="verse"><sup>6</sup> Oh, that the salvation of Israel would come from Zion! When God restores His captive people, let Jacob rejoice, let Israel be glad!</p>
-<h3>Psalm 54</h3>
+<h3>Psalm 54 (LXX 53)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, “Is David not hiding among us?” Save me, O God, by Your name, and vindicate me by Your might!</p>
 <p class="verse"><sup>2</sup> Hear my prayer, O God; listen to the words of my mouth.</p>
 <p class="verse"><sup>3</sup> For strangers rise up against me, and ruthless men seek my life—men with no regard for God. Selah</p>
@@ -280,7 +295,7 @@
 <p class="verse"><sup>5</sup> He will reward my enemies with evil. In Your faithfulness, destroy them.</p>
 <p class="verse"><sup>6</sup> Freely I will sacrifice to You; I will praise Your name, O LORD, for it is good.</p>
 <p class="verse"><sup>7</sup> For He has delivered me from every trouble, and my eyes have looked in triumph on my foes.</p>
-<h3>Psalm 55</h3>
+<h3>Psalm 55 (LXX 54)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. With stringed instruments. A Maskil of David. Listen to my prayer, O God, and do not ignore my plea.</p>
 <p class="verse"><sup>2</sup> Attend to me and answer me. I am restless in my complaint, and distraught</p>
 <p class="verse"><sup>3</sup> at the voice of the enemy, at the pressure of the wicked. For they bring down disaster upon me and resent me in their anger.</p>
@@ -304,40 +319,31 @@
 <p class="verse"><sup>21</sup> His speech is smooth as butter, but war is in his heart. His words are softer than oil, yet they are swords unsheathed.</p>
 <p class="verse"><sup>22</sup> Cast your burden upon the LORD and He will sustain you; He will never let the righteous be shaken.</p>
 <p class="verse"><sup>23</sup> But You, O God, will bring them down to the Pit of destruction; men of bloodshed and deceit will not live out half their days. But I will trust in You.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 27</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 27 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-26.html">← Day 26</a><a href="index.html">All days</a><a class="nav-next" href="day-28.html">Day 28 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-27-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

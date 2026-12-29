@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Notes — Optina Rule</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#7a1f2b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="theme.js?v=3"></script>
+</head>
+<body data-page="notes">
+  <a class="skip" href="#notes-main">Skip to notes</a>
+  <div class="sheet">
+    <span class="corner tl" aria-hidden="true"></span>
+    <span class="corner tr" aria-hidden="true"></span>
+    <span class="corner bl" aria-hidden="true"></span>
+    <span class="corner br" aria-hidden="true"></span>
+    <header class="banner">
+      <h1><span class="title-main">My Notes</span><span class="title-rest">Saved on this device</span></h1>
+      <nav class="day-nav" aria-label="Page navigation">
+        <a href="index.html">Home</a>
+        <a href="days/index.html">All 89 days</a>
+        <a href="kathismata/index.html">Kathismata</a>
+      </nav>
+    </header>
+    <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
+    <main id="notes-main">
+      <div class="btn-row">
+        <button type="button" id="share-notes" class="button apk-only">Share notes</button>
+        <button type="button" id="export-md" class="button button-secondary web-only">Export Markdown</button>
+        <button type="button" id="export-json" class="button button-secondary web-only">Backup JSON</button>
+        <button type="button" id="copy-notes" class="button button-secondary">Copy all notes</button>
+        <label class="button button-secondary" for="import-json">Restore JSON<input id="import-json" type="file" accept=".json,application/json" class="visually-hidden"></label>
+      </div>
+      <p id="notes-io-status" class="hint" role="status"></p>
+      <p id="notes-empty" class="intro">No notes saved yet. Open any reading day to write a note at the bottom of the page.</p>
+      <ol id="notes-list" class="notes-list"></ol>
+    </main>
+    <footer>
+      <p><a href="index.html">Home</a> · <a href="days/index.html">All 89 days</a></p>
+    </footer>
+  </div>
+  <script src="data/plan-meta.js?v=3"></script>
+  <script src="reader.js?v=3"></script>
+</body>
+</html>

@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="45" data-default-kathisma="5">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 45</span>
-        <span class="title-rest">Luke 1 · 2 Corinthians 8-9 · Kathisma 5</span>
+        <span id="day-subtitle" class="title-rest">Luke 1 · 2 Corinthians 8–9 · Kathisma 5</span>
       </h1>
-      <p class="day-nav"><a href="day-44.html">Day 44</a><a href="index.html">All days</a><a href="day-46.html">Day 46</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-44.html">← Day 44</a><a href="index.html">All days</a><a class="nav-next" href="day-46.html">Day 46 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Luke 1</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Luke 1</h2>
 <p class="verse"><sup>1</sup> Many have undertaken to compose an account of the things that have been fulfilled among us,</p>
 <p class="verse"><sup>2</sup> just as they were handed down to us by the initial eyewitnesses and servants of the word.</p>
 <p class="verse"><sup>3</sup> Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus,</p>
@@ -127,8 +114,9 @@
 <p class="verse"><sup>78</sup> because of the tender mercy of our God, by which the Dawn will visit us from on high,</p>
 <p class="verse"><sup>79</sup> to shine on those who live in darkness and in the shadow of death, to guide our feet into the path of peace.”</p>
 <p class="verse"><sup>80</sup> And the child grew and became strong in spirit; and he lived in the wilderness until the time of his public appearance to Israel.</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> 2 Corinthians 8-9</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> 2 Corinthians 8–9</h2>
 <h3>2 Corinthians 8</h3>
 <p class="verse"><sup>1</sup> Now, brothers, we want you to know about the grace that God has given the churches of Macedonia.</p>
 <p class="verse"><sup>2</sup> In the terrible ordeal they suffered, their abundant joy and deep poverty overflowed into rich generosity.</p>
@@ -170,9 +158,36 @@
 <p class="verse"><sup>13</sup> Because of the proof this ministry provides, the saints will glorify God for your obedient confession of the gospel of Christ, and for the generosity of your contribution to them and to all the others.</p>
 <p class="verse"><sup>14</sup> And their prayers for you will express their affection for you, because of the surpassing grace God has given you.</p>
 <p class="verse"><sup>15</sup> Thanks be to God for His indescribable gift!</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 5 · Psalms 33–37</h2>
-<h3>Psalm 33</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 5 · Psalms 32–36 LXX (Psalms 33–37 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5" selected>Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 33 (LXX 32)</h3>
 <p class="verse"><sup>1</sup> Rejoice in the LORD, O righteous ones; it is fitting for the upright to praise Him.</p>
 <p class="verse"><sup>2</sup> Praise the LORD with the harp; make music to Him with ten strings.</p>
 <p class="verse"><sup>3</sup> Sing to Him a new song; play skillfully with a shout of joy.</p>
@@ -195,7 +210,7 @@
 <p class="verse"><sup>20</sup> Our soul waits for the LORD; He is our help and our shield.</p>
 <p class="verse"><sup>21</sup> For our hearts rejoice in Him, since we trust in His holy name.</p>
 <p class="verse"><sup>22</sup> May Your loving devotion rest on us, O LORD, as we put our hope in You.</p>
-<h3>Psalm 34</h3>
+<h3>Psalm 34 (LXX 33)</h3>
 <p class="verse"><sup>1</sup> Of David, when he pretended to be insane before Abimelech, so that the king drove him away. I will bless the LORD at all times; His praise will always be on my lips.</p>
 <p class="verse"><sup>2</sup> My soul boasts in the LORD; let the oppressed hear and rejoice.</p>
 <p class="verse"><sup>3</sup> Magnify the LORD with me; let us exalt His name together.</p>
@@ -218,7 +233,7 @@
 <p class="verse"><sup>20</sup> He protects all his bones; not one of them will be broken.</p>
 <p class="verse"><sup>21</sup> Evil will slay the wicked, and the haters of the righteous will be condemned.</p>
 <p class="verse"><sup>22</sup> The LORD redeems His servants, and none who take refuge in Him will be condemned.</p>
-<h3>Psalm 35</h3>
+<h3>Psalm 35 (LXX 34)</h3>
 <p class="verse"><sup>1</sup> Of David. Contend with my opponents, O LORD; fight against those who fight against me.</p>
 <p class="verse"><sup>2</sup> Take up Your shield and buckler; arise and come to my aid.</p>
 <p class="verse"><sup>3</sup> Draw the spear and javelin against my pursuers; say to my soul: “I am your salvation.”</p>
@@ -247,7 +262,7 @@
 <p class="verse"><sup>26</sup> May those who gloat in my distress be ashamed and confounded; may those who exalt themselves over me be clothed in shame and reproach.</p>
 <p class="verse"><sup>27</sup> May those who favor my vindication shout for joy and gladness; may they always say, “Exalted be the LORD who delights in His servant’s well-being.”</p>
 <p class="verse"><sup>28</sup> Then my tongue will proclaim Your righteousness and Your praises all day long.</p>
-<h3>Psalm 36</h3>
+<h3>Psalm 36 (LXX 35)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David, the servant of the LORD. An oracle is in my heart regarding the transgression of the wicked man: There is no fear of God before his eyes.</p>
 <p class="verse"><sup>2</sup> For his eyes are too full of conceit to detect or hate his own sin.</p>
 <p class="verse"><sup>3</sup> The words of his mouth are wicked and deceitful; he has ceased to be wise and well-doing.</p>
@@ -260,7 +275,7 @@
 <p class="verse"><sup>10</sup> Extend Your loving devotion to those who know You, and Your righteousness to the upright in heart.</p>
 <p class="verse"><sup>11</sup> Let not the foot of the proud come against me, nor the hand of the wicked drive me away.</p>
 <p class="verse"><sup>12</sup> There the evildoers lie fallen, thrown down and unable to rise.</p>
-<h3>Psalm 37</h3>
+<h3>Psalm 37 (LXX 36)</h3>
 <p class="verse"><sup>1</sup> Of David. Do not fret over those who do evil; do not envy those who do wrong.</p>
 <p class="verse"><sup>2</sup> For they wither quickly like grass and wilt like tender plants.</p>
 <p class="verse"><sup>3</sup> Trust in the LORD and do good; dwell in the land and cultivate faithfulness.</p>
@@ -301,40 +316,31 @@
 <p class="verse"><sup>38</sup> But the transgressors will all be destroyed; the future of the wicked will be cut off.</p>
 <p class="verse"><sup>39</sup> The salvation of the righteous is from the LORD; He is their stronghold in time of trouble.</p>
 <p class="verse"><sup>40</sup> The LORD helps and delivers them; He rescues and saves them from the wicked, because they take refuge in Him.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 45</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 45 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-44.html">← Day 44</a><a href="index.html">All days</a><a class="nav-next" href="day-46.html">Day 46 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-45-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

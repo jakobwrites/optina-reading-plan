@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="80" data-default-kathisma="20">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 80</span>
-        <span class="title-rest">John 12 · Revelation 10-11 · Kathisma 20</span>
+        <span id="day-subtitle" class="title-rest">John 12 · Revelation 10–11 · Kathisma 20</span>
       </h1>
-      <p class="day-nav"><a href="day-79.html">Day 79</a><a href="index.html">All days</a><a href="day-81.html">Day 81</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-79.html">← Day 79</a><a href="index.html">All days</a><a class="nav-next" href="day-81.html">Day 81 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> John 12</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> John 12</h2>
 <p class="verse"><sup>1</sup> Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead.</p>
 <p class="verse"><sup>2</sup> So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him.</p>
 <p class="verse"><sup>3</sup> Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume.</p>
@@ -97,8 +84,9 @@
 <p class="verse"><sup>48</sup> There is a judge for the one who rejects Me and does not receive My words: The word that I have spoken will judge him on the last day.</p>
 <p class="verse"><sup>49</sup> I have not spoken on My own, but the Father who sent Me has commanded Me what to say and how to say it.</p>
 <p class="verse"><sup>50</sup> And I know that His command leads to eternal life. So I speak exactly what the Father has told Me to say.”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Revelation 10-11</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Revelation 10–11</h2>
 <h3>Revelation 10</h3>
 <p class="verse"><sup>1</sup> Then I saw another mighty angel coming down from heaven, wrapped in a cloud, with a rainbow above his head. His face was like the sun, and his legs were like pillars of fire.</p>
 <p class="verse"><sup>2</sup> He held in his hand a small scroll, which lay open. He placed his right foot on the sea and his left foot on the land.</p>
@@ -131,9 +119,36 @@
 <p class="verse"><sup>17</sup> saying: “We give thanks to You, O Lord God Almighty, the One who is and who was, because You have taken Your great power and have begun to reign.</p>
 <p class="verse"><sup>18</sup> The nations were enraged, and Your wrath has come. The time has come to judge the dead and to reward Your servants the prophets, as well as the saints and those who fear Your name, both small and great—and to destroy those who destroy the earth.”</p>
 <p class="verse"><sup>19</sup> Then the temple of God in heaven was opened, and the ark of His covenant appeared in His temple. And there were flashes of lightning, rumblings, peals of thunder, an earthquake, and a great hailstorm.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 20 · Psalms 144–150</h2>
-<h3>Psalm 144</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 20 · Psalms 143–150 LXX (Psalms 144–150 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20" selected>Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 144 (LXX 143)</h3>
 <p class="verse"><sup>1</sup> Of David. Blessed be the LORD, my Rock, who trains my hands for war, my fingers for battle.</p>
 <p class="verse"><sup>2</sup> He is my steadfast love and my fortress, my stronghold and my deliverer. He is my shield, in whom I take refuge, who subdues peoples under me.</p>
 <p class="verse"><sup>3</sup> O LORD, what is man, that You regard him, the son of man that You think of him?</p>
@@ -149,7 +164,7 @@
 <p class="verse"><sup>13</sup> Our storehouses will be full, supplying all manner of produce; our flocks will bring forth thousands, tens of thousands in our fields.</p>
 <p class="verse"><sup>14</sup> Our oxen will bear great loads. There will be no breach in the walls, no going into captivity, and no cry of lament in our streets.</p>
 <p class="verse"><sup>15</sup> Blessed are the people of whom this is so; blessed are the people whose God is the LORD.</p>
-<h3>Psalm 145</h3>
+<h3>Psalm 145 (LXX 144)</h3>
 <p class="verse"><sup>1</sup> A Psalm of praise. Of David. I will exalt You, my God and King; I will bless Your name forever and ever.</p>
 <p class="verse"><sup>2</sup> Every day I will bless You, and I will praise Your name forever and ever.</p>
 <p class="verse"><sup>3</sup> Great is the LORD and greatly to be praised; His greatness is unsearchable.</p>
@@ -171,7 +186,7 @@
 <p class="verse"><sup>19</sup> He fulfills the desires of those who fear Him; He hears their cry and saves them.</p>
 <p class="verse"><sup>20</sup> The LORD preserves all who love Him, but all the wicked He will destroy.</p>
 <p class="verse"><sup>21</sup> My mouth will declare the praise of the LORD; let every creature bless His holy name forever and ever.</p>
-<h3>Psalm 146</h3>
+<h3>Psalm 146 (LXX 145)</h3>
 <p class="verse"><sup>1</sup> Hallelujah! Praise the LORD, O my soul.</p>
 <p class="verse"><sup>2</sup> I will praise the LORD all my life; I will sing praises to my God while I have my being.</p>
 <p class="verse"><sup>3</sup> Put not your trust in princes, in mortal man, who cannot save.</p>
@@ -182,7 +197,7 @@
 <p class="verse"><sup>8</sup> the LORD opens the eyes of the blind, the LORD lifts those who are weighed down, the LORD loves the righteous.</p>
 <p class="verse"><sup>9</sup> The LORD protects foreigners; He sustains the fatherless and the widow, but the ways of the wicked He frustrates.</p>
 <p class="verse"><sup>10</sup> The LORD reigns forever, your God, O Zion, for all generations. Hallelujah!</p>
-<h3>Psalm 147</h3>
+<h3>Psalm 147 (LXX 146–147)</h3>
 <p class="verse"><sup>1</sup> Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him!</p>
 <p class="verse"><sup>2</sup> The LORD builds up Jerusalem; He gathers the exiles of Israel.</p>
 <p class="verse"><sup>3</sup> He heals the brokenhearted and binds up their wounds.</p>
@@ -235,40 +250,31 @@
 <p class="verse"><sup>4</sup> Praise Him with tambourine and dancing; praise Him with strings and flute.</p>
 <p class="verse"><sup>5</sup> Praise Him with clashing cymbals; praise Him with resounding cymbals.</p>
 <p class="verse"><sup>6</sup> Let everything that has breath praise the LORD! Hallelujah!</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 80</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 80 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-79.html">← Day 79</a><a href="index.html">All days</a><a class="nav-next" href="day-81.html">Day 81 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-80-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

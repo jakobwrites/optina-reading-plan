@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="6" data-default-kathisma="6">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 6</span>
-        <span class="title-rest">Matthew 6 · Acts 11-12 · Kathisma 6</span>
+        <span id="day-subtitle" class="title-rest">Matthew 6 · Acts 11–12 · Kathisma 6</span>
       </h1>
-      <p class="day-nav"><a href="day-5.html">Day 5</a><a href="index.html">All days</a><a href="day-7.html">Day 7</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-5.html">← Day 5</a><a href="index.html">All days</a><a class="nav-next" href="day-7.html">Day 7 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Matthew 6</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Matthew 6</h2>
 <p class="verse"><sup>1</sup> “Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven.</p>
 <p class="verse"><sup>2</sup> So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets, to be honored by men. Truly I tell you, they already have their full reward.</p>
 <p class="verse"><sup>3</sup> But when you give to the needy, do not let your left hand know what your right hand is doing,</p>
@@ -81,8 +68,9 @@
 <p class="verse"><sup>32</sup> For the Gentiles strive after all these things, and your heavenly Father knows that you need them.</p>
 <p class="verse"><sup>33</sup> But seek first the kingdom of God and His righteousness, and all these things will be added unto you.</p>
 <p class="verse"><sup>34</sup> Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own.</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Acts 11-12</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Acts 11–12</h2>
 <h3>Acts 11</h3>
 <p class="verse"><sup>1</sup> The apostles and brothers throughout Judea soon heard that the Gentiles also had received the word of God.</p>
 <p class="verse"><sup>2</sup> So when Peter went up to Jerusalem, the circumcised believers took issue with him</p>
@@ -140,9 +128,36 @@
 <p class="verse"><sup>23</sup> Immediately, because Herod did not give glory to God, an angel of the Lord struck him down, and he was eaten by worms and died.</p>
 <p class="verse"><sup>24</sup> But the word of God continued to spread and multiply.</p>
 <p class="verse"><sup>25</sup> When Barnabas and Saul had fulfilled their mission to Jerusalem, they returned, bringing with them John, also called Mark.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 6 · Psalms 38–46</h2>
-<h3>Psalm 38</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 6 · Psalms 37–45 LXX (Psalms 38–46 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6" selected>Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 38 (LXX 37)</h3>
 <p class="verse"><sup>1</sup> A Psalm of David, for remembrance. O LORD, do not rebuke me in Your anger or discipline me in Your wrath.</p>
 <p class="verse"><sup>2</sup> For Your arrows have pierced me deeply, and Your hand has pressed down on me.</p>
 <p class="verse"><sup>3</sup> There is no soundness in my body because of Your anger; there is no rest in my bones because of my sin.</p>
@@ -165,7 +180,7 @@
 <p class="verse"><sup>20</sup> Those who repay my good with evil attack me for pursuing the good.</p>
 <p class="verse"><sup>21</sup> Do not forsake me, O LORD; be not far from me, O my God.</p>
 <p class="verse"><sup>22</sup> Come quickly to help me, O Lord my Savior.</p>
-<h3>Psalm 39</h3>
+<h3>Psalm 39 (LXX 38)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. For Jeduthun. A Psalm of David. I said, “I will watch my ways so that I will not sin with my tongue; I will guard my mouth with a muzzle as long as the wicked are present.”</p>
 <p class="verse"><sup>2</sup> I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred.</p>
 <p class="verse"><sup>3</sup> My heart grew hot within me; as I mused, the fire burned. Then I spoke with my tongue:</p>
@@ -179,7 +194,7 @@
 <p class="verse"><sup>11</sup> You discipline and correct a man for his iniquity, consuming like a moth what he holds dear; surely each man is but a vapor. Selah</p>
 <p class="verse"><sup>12</sup> Hear my prayer, O LORD, and give ear to my cry for help; do not be deaf to my weeping. For I am a foreigner dwelling with You, a stranger like all my fathers.</p>
 <p class="verse"><sup>13</sup> Turn Your gaze away from me, that I may again be cheered before I depart and am no more.”</p>
-<h3>Psalm 40</h3>
+<h3>Psalm 40 (LXX 39)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. I waited patiently for the LORD; He inclined to me and heard my cry.</p>
 <p class="verse"><sup>2</sup> He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm.</p>
 <p class="verse"><sup>3</sup> He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the LORD.</p>
@@ -197,7 +212,7 @@
 <p class="verse"><sup>15</sup> May those who say to me, “Aha, aha!” be appalled at their own shame.</p>
 <p class="verse"><sup>16</sup> May all who seek You rejoice and be glad in You; may those who love Your salvation always say, “The LORD be magnified!”</p>
 <p class="verse"><sup>17</sup> But I am poor and needy; may the Lord think of me. You are my helper and deliverer; O my God, do not delay.</p>
-<h3>Psalm 41</h3>
+<h3>Psalm 41 (LXX 40)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. Blessed is the one who cares for the poor; the LORD will deliver him in the day of trouble.</p>
 <p class="verse"><sup>2</sup> The LORD will protect and preserve him; He will bless him in the land and refuse to give him over to the will of his foes.</p>
 <p class="verse"><sup>3</sup> The LORD will sustain him on his bed of illness and restore him from his bed of sickness.</p>
@@ -211,7 +226,7 @@
 <p class="verse"><sup>11</sup> By this I know that You delight in me, for my enemy does not triumph over me.</p>
 <p class="verse"><sup>12</sup> In my integrity You uphold me and set me in Your presence forever.</p>
 <p class="verse"><sup>13</sup> Blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen.</p>
-<h3>Psalm 42</h3>
+<h3>Psalm 42 (LXX 41)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Maskil of the sons of Korah. As the deer pants for streams of water, so my soul longs after You, O God.</p>
 <p class="verse"><sup>2</sup> My soul thirsts for God, the living God. When shall I come and appear in God’s presence?</p>
 <p class="verse"><sup>3</sup> My tears have been my food both day and night, while men ask me all day long, “Where is your God?”</p>
@@ -223,13 +238,13 @@
 <p class="verse"><sup>9</sup> I say to God my Rock, “Why have You forgotten me? Why must I walk in sorrow because of the enemy’s oppression?”</p>
 <p class="verse"><sup>10</sup> Like the crushing of my bones, my enemies taunt me, while they say to me all day long, “Where is your God?”</p>
 <p class="verse"><sup>11</sup> Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God.</p>
-<h3>Psalm 43</h3>
+<h3>Psalm 43 (LXX 42)</h3>
 <p class="verse"><sup>1</sup> Vindicate me, O God, and plead my case against an ungodly nation; deliver me from deceitful and unjust men.</p>
 <p class="verse"><sup>2</sup> For You are the God of my refuge. Why have You rejected me? Why must I walk in sorrow because of the enemy’s oppression?</p>
 <p class="verse"><sup>3</sup> Send out Your light and Your truth; let them lead me. Let them bring me to Your holy mountain and to the place where You dwell.</p>
 <p class="verse"><sup>4</sup> Then I will go to the altar of God, to God, my greatest joy. I will praise You with the harp, O God, my God.</p>
 <p class="verse"><sup>5</sup> Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God.</p>
-<h3>Psalm 44</h3>
+<h3>Psalm 44 (LXX 43)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Maskil of the sons of Korah. We have heard with our ears, O God; our fathers have told us the work You did in their days, in the days of old.</p>
 <p class="verse"><sup>2</sup> With Your hand You drove out the nations and planted our fathers there; You crushed the peoples and cast them out.</p>
 <p class="verse"><sup>3</sup> For it was not by their sword that they took the land; their arm did not bring them victory. It was by Your right hand, Your arm, and the light of Your face, because You favored them.</p>
@@ -256,7 +271,7 @@
 <p class="verse"><sup>24</sup> Why do You hide Your face and forget our affliction and oppression?</p>
 <p class="verse"><sup>25</sup> For our soul has sunk to the dust; our bodies cling to the earth.</p>
 <p class="verse"><sup>26</sup> Rise up; be our help! Redeem us on account of Your loving devotion.</p>
-<h3>Psalm 45</h3>
+<h3>Psalm 45 (LXX 44)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. To the tune of “The Lilies.” A Maskil of the sons of Korah. A love song. My heart is stirred by a noble theme as I recite my verses to the king; my tongue is the pen of a skillful writer.</p>
 <p class="verse"><sup>2</sup> You are the most handsome of men; grace has anointed your lips; therefore God has blessed you forever.</p>
 <p class="verse"><sup>3</sup> Strap your sword at your side, O mighty warrior; appear in your majesty and splendor.</p>
@@ -274,7 +289,7 @@
 <p class="verse"><sup>15</sup> They are led in with joy and gladness; they enter the palace of the king.</p>
 <p class="verse"><sup>16</sup> Your sons will succeed your fathers; you will make them princes throughout the land.</p>
 <p class="verse"><sup>17</sup> I will commemorate your name through all generations; therefore the nations will praise you forever and ever.</p>
-<h3>Psalm 46</h3>
+<h3>Psalm 46 (LXX 45)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. Of the sons of Korah. According to Alamoth. A song. God is our refuge and strength, an ever-present help in times of trouble.</p>
 <p class="verse"><sup>2</sup> Therefore we will not fear, though the earth is transformed and the mountains are toppled into the depths of the seas,</p>
 <p class="verse"><sup>3</sup> though their waters roar and foam and the mountains quake in the surge. Selah</p>
@@ -286,40 +301,31 @@
 <p class="verse"><sup>9</sup> He makes wars to cease throughout the earth; He breaks the bow and shatters the spear; He burns the shields in the fire.</p>
 <p class="verse"><sup>10</sup> “Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”</p>
 <p class="verse"><sup>11</sup> The LORD of Hosts is with us; the God of Jacob is our fortress. Selah</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 6</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 6 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-5.html">← Day 5</a><a href="index.html">All days</a><a class="nav-next" href="day-7.html">Day 7 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-6-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="64" data-default-kathisma="4">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 64</span>
-        <span class="title-rest">Luke 20 · 1 Timothy 5-6 · Kathisma 4</span>
+        <span id="day-subtitle" class="title-rest">Luke 20 · 1 Timothy 5–6 · Kathisma 4</span>
       </h1>
-      <p class="day-nav"><a href="day-63.html">Day 63</a><a href="index.html">All days</a><a href="day-65.html">Day 65</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-63.html">← Day 63</a><a href="index.html">All days</a><a class="nav-next" href="day-65.html">Day 65 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Luke 20</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Luke 20</h2>
 <p class="verse"><sup>1</sup> One day as Jesus was teaching the people in the temple courts and proclaiming the gospel, the chief priests and scribes, together with the elders, came up to Him.</p>
 <p class="verse"><sup>2</sup> “Tell us,” they said, “by what authority are You doing these things, and who gave You this authority?”</p>
 <p class="verse"><sup>3</sup> “I will also ask you a question,” Jesus replied. “Tell Me:</p>
@@ -94,8 +81,9 @@
 <p class="verse"><sup>45</sup> In the hearing of all the people, Jesus said to His disciples,</p>
 <p class="verse"><sup>46</sup> “Beware of the scribes. They like to walk around in long robes, and they love the greetings in the marketplaces, the chief seats in the synagogues, and the places of honor at banquets.</p>
 <p class="verse"><sup>47</sup> They defraud widows of their houses, and for a show make lengthy prayers. These men will receive greater condemnation.”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> 1 Timothy 5-6</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> 1 Timothy 5–6</h2>
 <h3>1 Timothy 5</h3>
 <p class="verse"><sup>1</sup> Do not rebuke an older man, but appeal to him as to a father. Treat younger men as brothers,</p>
 <p class="verse"><sup>2</sup> older women as mothers, and younger women as sisters, with absolute purity.</p>
@@ -144,9 +132,36 @@
 <p class="verse"><sup>19</sup> treasuring up for themselves a firm foundation for the future, so that they may take hold of that which is truly life.</p>
 <p class="verse"><sup>20</sup> O Timothy, guard what has been entrusted to you. Avoid irreverent, empty chatter and the opposing arguments of so-called “knowledge,”</p>
 <p class="verse"><sup>21</sup> which some have professed and thus swerved away from the faith. Grace be with you all.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 4 · Psalms 25–32</h2>
-<h3>Psalm 25</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 4 · Psalms 24–31 LXX (Psalms 25–32 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4" selected>Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 25 (LXX 24)</h3>
 <p class="verse"><sup>1</sup> Of David. To You, O LORD, I lift up my soul;</p>
 <p class="verse"><sup>2</sup> in You, my God, I trust. Do not let me be put to shame; do not let my enemies exult over me.</p>
 <p class="verse"><sup>3</sup> Surely none who wait for You will be put to shame; but those who engage in treachery without cause will be disgraced.</p>
@@ -169,7 +184,7 @@
 <p class="verse"><sup>20</sup> Guard my soul and deliver me; let me not be put to shame, for I take refuge in You.</p>
 <p class="verse"><sup>21</sup> May integrity and uprightness preserve me, because I wait for You.</p>
 <p class="verse"><sup>22</sup> Redeem Israel, O God, from all its distress.</p>
-<h3>Psalm 26</h3>
+<h3>Psalm 26 (LXX 25)</h3>
 <p class="verse"><sup>1</sup> Of David. Vindicate me, O LORD! For I have walked with integrity; I have trusted in the LORD without wavering.</p>
 <p class="verse"><sup>2</sup> Test me, O LORD, and try me; examine my heart and mind.</p>
 <p class="verse"><sup>3</sup> For Your loving devotion is before my eyes, and I have walked in Your truth.</p>
@@ -182,7 +197,7 @@
 <p class="verse"><sup>10</sup> in whose hands are wicked schemes, whose right hands are full of bribes.</p>
 <p class="verse"><sup>11</sup> But I will walk with integrity; redeem me and be merciful to me.</p>
 <p class="verse"><sup>12</sup> My feet stand on level ground; in the congregations I will bless the LORD.</p>
-<h3>Psalm 27</h3>
+<h3>Psalm 27 (LXX 26)</h3>
 <p class="verse"><sup>1</sup> Of David. The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—whom shall I dread?</p>
 <p class="verse"><sup>2</sup> When the wicked came upon me to devour my flesh, my enemies and foes stumbled and fell.</p>
 <p class="verse"><sup>3</sup> Though an army encamps around me, my heart will not fear; though a war breaks out against me, I will keep my trust.</p>
@@ -197,7 +212,7 @@
 <p class="verse"><sup>12</sup> Do not hand me over to the will of my foes, for false witnesses rise up against me, breathing out violence.</p>
 <p class="verse"><sup>13</sup> Still I am certain to see the goodness of the LORD in the land of the living.</p>
 <p class="verse"><sup>14</sup> Wait patiently for the LORD; be strong and courageous. Wait patiently for the LORD!</p>
-<h3>Psalm 28</h3>
+<h3>Psalm 28 (LXX 27)</h3>
 <p class="verse"><sup>1</sup> Of David. To You, O LORD, I call; be not deaf to me, O my Rock. For if You remain silent, I will be like those descending to the Pit.</p>
 <p class="verse"><sup>2</sup> Hear my cry for mercy when I call to You for help, when I lift up my hands toward Your holy sanctuary.</p>
 <p class="verse"><sup>3</sup> Do not drag me away with the wicked, and with the workers of iniquity, who speak peace to their neighbors while malice is in their hearts.</p>
@@ -207,7 +222,7 @@
 <p class="verse"><sup>7</sup> The LORD is my strength and my shield; my heart trusts in Him, and I am helped. Therefore my heart rejoices, and I give thanks to Him with my song.</p>
 <p class="verse"><sup>8</sup> The LORD is the strength of His people, a stronghold of salvation for His anointed.</p>
 <p class="verse"><sup>9</sup> Save Your people and bless Your inheritance; shepherd them and carry them forever.</p>
-<h3>Psalm 29</h3>
+<h3>Psalm 29 (LXX 28)</h3>
 <p class="verse"><sup>1</sup> A Psalm of David. Ascribe to the LORD, O heavenly beings, ascribe to the LORD glory and strength.</p>
 <p class="verse"><sup>2</sup> Ascribe to the LORD the glory due His name; worship the LORD in the splendor of His holiness.</p>
 <p class="verse"><sup>3</sup> The voice of the LORD is over the waters; the God of glory thunders; the LORD is heard over many waters.</p>
@@ -219,7 +234,7 @@
 <p class="verse"><sup>9</sup> The voice of the LORD twists the oaks and strips the forests bare. And in His temple all cry, “Glory!”</p>
 <p class="verse"><sup>10</sup> The LORD sits enthroned over the flood; the LORD is enthroned as King forever.</p>
 <p class="verse"><sup>11</sup> The LORD gives His people strength; the LORD blesses His people with peace.</p>
-<h3>Psalm 30</h3>
+<h3>Psalm 30 (LXX 29)</h3>
 <p class="verse"><sup>1</sup> A Psalm. A song for the dedication of the temple. Of David. I will exalt You, O LORD, for You have lifted me up and have not allowed my foes to rejoice over me.</p>
 <p class="verse"><sup>2</sup> O LORD my God, I cried to You for help, and You healed me.</p>
 <p class="verse"><sup>3</sup> O LORD, You pulled me up from Sheol; You spared me from descending into the Pit.</p>
@@ -232,7 +247,7 @@
 <p class="verse"><sup>10</sup> Hear me, O LORD, and have mercy; O LORD, be my helper.”</p>
 <p class="verse"><sup>11</sup> You turned my mourning into dancing; You peeled off my sackcloth and clothed me with joy,</p>
 <p class="verse"><sup>12</sup> that my heart may sing Your praises and not be silent. O LORD my God, I will give thanks forever.</p>
-<h3>Psalm 31</h3>
+<h3>Psalm 31 (LXX 30)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. In You, O LORD, I have taken refuge; let me never be put to shame; save me by Your righteousness.</p>
 <p class="verse"><sup>2</sup> Incline Your ear to me; come quickly to my rescue. Be my rock of refuge, the stronghold of my deliverance.</p>
 <p class="verse"><sup>3</sup> For You are my rock and my fortress; lead me and guide me for the sake of Your name.</p>
@@ -257,7 +272,7 @@
 <p class="verse"><sup>22</sup> In my alarm I said, “I am cut off from Your sight!” But You heard my plea for mercy when I called to You for help.</p>
 <p class="verse"><sup>23</sup> Love the LORD, all His saints. The LORD preserves the faithful, but fully repays the arrogant.</p>
 <p class="verse"><sup>24</sup> Be strong and courageous, all you who hope in the LORD.</p>
-<h3>Psalm 32</h3>
+<h3>Psalm 32 (LXX 31)</h3>
 <p class="verse"><sup>1</sup> Of David. A Maskil. Blessed is he whose transgressions are forgiven, whose sins are covered.</p>
 <p class="verse"><sup>2</sup> Blessed is the man whose iniquity the LORD does not count against him, in whose spirit there is no deceit.</p>
 <p class="verse"><sup>3</sup> When I kept silent, my bones became brittle from my groaning all day long.</p>
@@ -269,40 +284,31 @@
 <p class="verse"><sup>9</sup> Do not be like the horse or mule, which have no understanding; they must be controlled with bit and bridle to make them come to you.</p>
 <p class="verse"><sup>10</sup> Many are the sorrows of the wicked, but loving devotion surrounds him who trusts in the LORD.</p>
 <p class="verse"><sup>11</sup> Be glad in the LORD and rejoice, O righteous ones; shout for joy, all you upright in heart.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 64</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 64 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-63.html">← Day 63</a><a href="index.html">All days</a><a class="nav-next" href="day-65.html">Day 65 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-64-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

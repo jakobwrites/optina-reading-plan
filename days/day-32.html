@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="32" data-default-kathisma="12">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 32</span>
-        <span class="title-rest">Mark 4 · Romans 14-15 · Kathisma 12</span>
+        <span id="day-subtitle" class="title-rest">Mark 4 · Romans 14–15 · Kathisma 12</span>
       </h1>
-      <p class="day-nav"><a href="day-31.html">Day 31</a><a href="index.html">All days</a><a href="day-33.html">Day 33</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-31.html">← Day 31</a><a href="index.html">All days</a><a class="nav-next" href="day-33.html">Day 33 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Mark 4</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Mark 4</h2>
 <p class="verse"><sup>1</sup> Once again Jesus began to teach beside the sea, and such a large crowd gathered around Him that He got into a boat and sat in it, while all the people crowded along the shore.</p>
 <p class="verse"><sup>2</sup> And He taught them many things in parables, and in His teaching He said,</p>
 <p class="verse"><sup>3</sup> “Listen! A farmer went out to sow his seed.</p>
@@ -88,8 +75,9 @@
 <p class="verse"><sup>39</sup> Then Jesus got up and rebuked the wind and the sea. “Silence!” He commanded. “Be still!” And the wind died down, and it was perfectly calm.</p>
 <p class="verse"><sup>40</sup> “Why are you so afraid?” He asked. “Do you still have no faith?”</p>
 <p class="verse"><sup>41</sup> Overwhelmed with fear, they asked one another, “Who is this, that even the wind and the sea obey Him?”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Romans 14-15</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Romans 14–15</h2>
 <h3>Romans 14</h3>
 <p class="verse"><sup>1</sup> Accept him whose faith is weak, without passing judgment on his opinions.</p>
 <p class="verse"><sup>2</sup> For one person has faith to eat all things, while another, who is weak, eats only vegetables.</p>
@@ -148,9 +136,36 @@
 <p class="verse"><sup>31</sup> Pray that I may be delivered from the unbelievers in Judea, and that my service in Jerusalem may be acceptable to the saints there,</p>
 <p class="verse"><sup>32</sup> so that by God’s will I may come to you with joy and together with you be refreshed.</p>
 <p class="verse"><sup>33</sup> The God of peace be with all of you. Amen.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 12 · Psalms 86–91</h2>
-<h3>Psalm 86</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 12 · Psalms 85–90 LXX (Psalms 86–91 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12" selected>Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 86 (LXX 85)</h3>
 <p class="verse"><sup>1</sup> A prayer of David. Incline Your ear, O LORD, and answer me, for I am poor and needy.</p>
 <p class="verse"><sup>2</sup> Preserve my soul, for I am godly. You are my God; save Your servant who trusts in You.</p>
 <p class="verse"><sup>3</sup> Be merciful to me, O Lord, for I call to You all day long.</p>
@@ -168,7 +183,7 @@
 <p class="verse"><sup>15</sup> But You, O Lord, are a compassionate and gracious God, slow to anger, abounding in loving devotion and faithfulness.</p>
 <p class="verse"><sup>16</sup> Turn to me and have mercy; grant Your strength to Your servant; save the son of Your maidservant.</p>
 <p class="verse"><sup>17</sup> Show me a sign of Your goodness, that my enemies may see and be ashamed; for You, O LORD, have helped me and comforted me.</p>
-<h3>Psalm 87</h3>
+<h3>Psalm 87 (LXX 86)</h3>
 <p class="verse"><sup>1</sup> A Psalm of the sons of Korah. A song. He has founded His city on the holy mountains.</p>
 <p class="verse"><sup>2</sup> The LORD loves the gates of Zion more than all the dwellings of Jacob.</p>
 <p class="verse"><sup>3</sup> Glorious things are ascribed to you, O city of God. Selah</p>
@@ -176,7 +191,7 @@
 <p class="verse"><sup>5</sup> And it will be said of Zion: “This one and that one were born in her, and the Most High Himself will establish her.”</p>
 <p class="verse"><sup>6</sup> The LORD will record in the register of the peoples: “This one was born in Zion.” Selah</p>
 <p class="verse"><sup>7</sup> Singers and pipers will proclaim, “All my springs of joy are in You.”</p>
-<h3>Psalm 88</h3>
+<h3>Psalm 88 (LXX 87)</h3>
 <p class="verse"><sup>1</sup> A song. A Psalm of the sons of Korah. For the choirmaster. According to Mahalath Leannoth. A Maskil of Heman the Ezrahite. O LORD, the God of my salvation, day and night I cry out before You.</p>
 <p class="verse"><sup>2</sup> May my prayer come before You; incline Your ear to my cry.</p>
 <p class="verse"><sup>3</sup> For my soul is full of troubles, and my life draws near to Sheol.</p>
@@ -195,7 +210,7 @@
 <p class="verse"><sup>16</sup> Your wrath has swept over me; Your terrors have destroyed me.</p>
 <p class="verse"><sup>17</sup> All day long they engulf me like water; they enclose me on every side.</p>
 <p class="verse"><sup>18</sup> You have removed my beloved and my friend; darkness is my closest companion.</p>
-<h3>Psalm 89</h3>
+<h3>Psalm 89 (LXX 88)</h3>
 <p class="verse"><sup>1</sup> A Maskil of Ethan the Ezrahite. I will sing of the loving devotion of the LORD forever; with my mouth I will proclaim Your faithfulness to all generations.</p>
 <p class="verse"><sup>2</sup> For I have said, “Loving devotion is built up forever; in the heavens You establish Your faithfulness.”</p>
 <p class="verse"><sup>3</sup> You said, “I have made a covenant with My chosen one, I have sworn to David My servant:</p>
@@ -248,7 +263,7 @@
 <p class="verse"><sup>50</sup> Remember, O Lord, the reproach of Your servants, which I bear in my heart from so many people—</p>
 <p class="verse"><sup>51</sup> how Your enemies have taunted, O LORD, and have mocked every step of Your anointed one!</p>
 <p class="verse"><sup>52</sup> Blessed be the LORD forever! Amen and amen.</p>
-<h3>Psalm 90</h3>
+<h3>Psalm 90 (LXX 89)</h3>
 <p class="verse"><sup>1</sup> A prayer of Moses the man of God. Lord, You have been our dwelling place through all generations.</p>
 <p class="verse"><sup>2</sup> Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.</p>
 <p class="verse"><sup>3</sup> You return man to dust, saying, “Return, O sons of mortals.”</p>
@@ -266,7 +281,7 @@
 <p class="verse"><sup>15</sup> Make us glad for as many days as You have afflicted us, for as many years as we have seen evil.</p>
 <p class="verse"><sup>16</sup> May Your work be shown to Your servants, and Your splendor to their children.</p>
 <p class="verse"><sup>17</sup> May the favor of the Lord our God rest upon us; establish for us the work of our hands—yes, establish the work of our hands!</p>
-<h3>Psalm 91</h3>
+<h3>Psalm 91 (LXX 90)</h3>
 <p class="verse"><sup>1</sup> He who dwells in the shelter of the Most High will abide in the shadow of the Almighty.</p>
 <p class="verse"><sup>2</sup> I will say to the LORD, “You are my refuge and my fortress, my God, in whom I trust.”</p>
 <p class="verse"><sup>3</sup> Surely He will deliver you from the snare of the fowler, and from the deadly plague.</p>
@@ -283,40 +298,31 @@
 <p class="verse"><sup>14</sup> “Because he loves Me, I will deliver him; because he knows My name, I will protect him.</p>
 <p class="verse"><sup>15</sup> When he calls out to Me, I will answer him; I will be with him in trouble. I will deliver him and honor him.</p>
 <p class="verse"><sup>16</sup> With long life I will satisfy him and show him My salvation.”</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 32</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 32 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-31.html">← Day 31</a><a href="index.html">All days</a><a class="nav-next" href="day-33.html">Day 33 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-32-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

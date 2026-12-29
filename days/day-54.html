@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="54" data-default-kathisma="14">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 54</span>
-        <span class="title-rest">Luke 10 · Philippians 1-2 · Kathisma 14</span>
+        <span id="day-subtitle" class="title-rest">Luke 10 · Philippians 1–2 · Kathisma 14</span>
       </h1>
-      <p class="day-nav"><a href="day-53.html">Day 53</a><a href="index.html">All days</a><a href="day-55.html">Day 55</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-53.html">← Day 53</a><a href="index.html">All days</a><a class="nav-next" href="day-55.html">Day 55 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Luke 10</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Luke 10</h2>
 <p class="verse"><sup>1</sup> After this, the Lord appointed seventy-two others and sent them two by two ahead of Him to every town and place He was about to visit.</p>
 <p class="verse"><sup>2</sup> And He told them, “The harvest is plentiful, but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest.</p>
 <p class="verse"><sup>3</sup> Go! I am sending you out like lambs among wolves.</p>
@@ -89,8 +76,9 @@
 <p class="verse"><sup>40</sup> But Martha was distracted by all the preparations to be made. She came to Jesus and said, “Lord, do You not care that my sister has left me to serve alone? Tell her to help me!”</p>
 <p class="verse"><sup>41</sup> “Martha, Martha,” the Lord replied, “you are worried and upset about many things.</p>
 <p class="verse"><sup>42</sup> But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her.”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Philippians 1-2</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Philippians 1–2</h2>
 <h3>Philippians 1</h3>
 <p class="verse"><sup>1</sup> Paul and Timothy, servants of Christ Jesus, To all the saints in Christ Jesus at Philippi, together with the overseers and deacons:</p>
 <p class="verse"><sup>2</sup> Grace and peace to you from God our Father and the Lord Jesus Christ.</p>
@@ -153,9 +141,36 @@
 <p class="verse"><sup>28</sup> Therefore I am all the more eager to send him, so that when you see him again you may rejoice, and I may be less anxious.</p>
 <p class="verse"><sup>29</sup> Welcome him in the Lord with great joy, and honor men like him,</p>
 <p class="verse"><sup>30</sup> because he nearly died for the work of Christ, risking his life to make up for your deficit of service to me.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 14 · Psalms 102–105</h2>
-<h3>Psalm 102</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 14 · Psalms 101–104 LXX (Psalms 102–105 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14" selected>Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 102 (LXX 101)</h3>
 <p class="verse"><sup>1</sup> A prayer of one who is afflicted, when he grows faint and pours out his lament before the LORD. Hear my prayer, O LORD; let my cry for help come before You.</p>
 <p class="verse"><sup>2</sup> Do not hide Your face from me in my day of distress. Incline Your ear to me; answer me quickly when I call.</p>
 <p class="verse"><sup>3</sup> For my days vanish like smoke, and my bones burn like glowing embers.</p>
@@ -184,7 +199,7 @@
 <p class="verse"><sup>26</sup> They will perish, but You remain; they will all wear out like a garment. Like clothing You will change them, and they will be passed on.</p>
 <p class="verse"><sup>27</sup> But You remain the same, and Your years will never end.</p>
 <p class="verse"><sup>28</sup> The children of Your servants will dwell securely, and their descendants will be established before You.”</p>
-<h3>Psalm 103</h3>
+<h3>Psalm 103 (LXX 102)</h3>
 <p class="verse"><sup>1</sup> Of David. Bless the LORD, O my soul; all that is within me, bless His holy name.</p>
 <p class="verse"><sup>2</sup> Bless the LORD, O my soul, and do not forget all His kind deeds—</p>
 <p class="verse"><sup>3</sup> He who forgives all your iniquities and heals all your diseases,</p>
@@ -207,7 +222,7 @@
 <p class="verse"><sup>20</sup> Bless the LORD, all His angels mighty in strength who carry out His word, who hearken to the voice of His command.</p>
 <p class="verse"><sup>21</sup> Bless the LORD, all His hosts, you servants who do His will.</p>
 <p class="verse"><sup>22</sup> Bless the LORD, all His works in all places of His dominion. Bless the LORD, O my soul!</p>
-<h3>Psalm 104</h3>
+<h3>Psalm 104 (LXX 103)</h3>
 <p class="verse"><sup>1</sup> Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty.</p>
 <p class="verse"><sup>2</sup> He wraps Himself in light as with a garment; He stretches out the heavens like a tent,</p>
 <p class="verse"><sup>3</sup> laying the beams of His chambers in the waters above, making the clouds His chariot, walking on the wings of the wind.</p>
@@ -243,7 +258,7 @@
 <p class="verse"><sup>33</sup> I will sing to the LORD all my life; I will sing praise to my God while I have my being.</p>
 <p class="verse"><sup>34</sup> May my meditation be pleasing to Him, for I rejoice in the LORD.</p>
 <p class="verse"><sup>35</sup> May sinners vanish from the earth and the wicked be no more. Bless the LORD, O my soul. Hallelujah!</p>
-<h3>Psalm 105</h3>
+<h3>Psalm 105 (LXX 104)</h3>
 <p class="verse"><sup>1</sup> Give thanks to the LORD, call upon His name; make known His deeds among the nations.</p>
 <p class="verse"><sup>2</sup> Sing to Him, sing praises to Him; tell of all His wonders.</p>
 <p class="verse"><sup>3</sup> Glory in His holy name; let the hearts of those who seek the LORD rejoice.</p>
@@ -289,40 +304,31 @@
 <p class="verse"><sup>43</sup> He brought forth His people with rejoicing, His chosen with shouts of joy.</p>
 <p class="verse"><sup>44</sup> He gave them the lands of the nations, that they might inherit the fruit of others’ labor,</p>
 <p class="verse"><sup>45</sup> that they might keep His statutes and obey His laws. Hallelujah!</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 54</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 54 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-53.html">← Day 53</a><a href="index.html">All days</a><a class="nav-next" href="day-55.html">Day 55 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-54-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

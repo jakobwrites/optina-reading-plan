@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="69" data-default-kathisma="9">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 69</span>
-        <span class="title-rest">John 1 · Hebrews 1-2 · Kathisma 9</span>
+        <span id="day-subtitle" class="title-rest">John 1 · Hebrews 1–2 · Kathisma 9</span>
       </h1>
-      <p class="day-nav"><a href="day-68.html">Day 68</a><a href="index.html">All days</a><a href="day-70.html">Day 70</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-68.html">← Day 68</a><a href="index.html">All days</a><a class="nav-next" href="day-70.html">Day 70 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> John 1</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> John 1</h2>
 <p class="verse"><sup>1</sup> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
 <p class="verse"><sup>2</sup> He was with God in the beginning.</p>
 <p class="verse"><sup>3</sup> Through Him all things were made, and without Him nothing was made that has been made.</p>
@@ -98,8 +85,9 @@
 <p class="verse"><sup>49</sup> “Rabbi,” Nathanael answered, “You are the Son of God! You are the King of Israel!”</p>
 <p class="verse"><sup>50</sup> Jesus said to him, “Do you believe just because I told you I saw you under the fig tree? You will see greater things than these.”</p>
 <p class="verse"><sup>51</sup> Then He declared, “Truly, truly, I tell you, you will all see heaven open and the angels of God ascending and descending on the Son of Man.”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Hebrews 1-2</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Hebrews 1–2</h2>
 <h3>Hebrews 1</h3>
 <p class="verse"><sup>1</sup> On many past occasions and in many different ways, God spoke to our fathers through the prophets.</p>
 <p class="verse"><sup>2</sup> But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.</p>
@@ -134,9 +122,36 @@
 <p class="verse"><sup>16</sup> For surely it is not the angels He helps, but the descendants of Abraham.</p>
 <p class="verse"><sup>17</sup> For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.</p>
 <p class="verse"><sup>18</sup> Because He Himself suffered when He was tempted, He is able to help those who are being tempted.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 9 · Psalms 65–70</h2>
-<h3>Psalm 65</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 9 · Psalms 64–69 LXX (Psalms 65–70 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9" selected>Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 65 (LXX 64)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. A song. Praise awaits You, O God, in Zion; to You our vows will be fulfilled.</p>
 <p class="verse"><sup>2</sup> O You who listen to prayer, all people will come to You.</p>
 <p class="verse"><sup>3</sup> When iniquities prevail against me, You atone for our transgressions.</p>
@@ -150,7 +165,7 @@
 <p class="verse"><sup>11</sup> You crown the year with Your bounty, and Your paths overflow with plenty.</p>
 <p class="verse"><sup>12</sup> The pastures of the wilderness overflow; the hills are robed with joy.</p>
 <p class="verse"><sup>13</sup> The pastures are clothed with flocks, and the valleys are decked with grain. They shout in triumph; indeed, they sing.</p>
-<h3>Psalm 66</h3>
+<h3>Psalm 66 (LXX 65)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A song. A Psalm. Make a joyful noise to God, all the earth!</p>
 <p class="verse"><sup>2</sup> Sing the glory of His name; make His praise glorious.</p>
 <p class="verse"><sup>3</sup> Say to God, “How awesome are Your deeds! So great is Your power that Your enemies cower before You.</p>
@@ -171,7 +186,7 @@
 <p class="verse"><sup>18</sup> If I had cherished iniquity in my heart, the Lord would not have listened.</p>
 <p class="verse"><sup>19</sup> But God has surely heard; He has attended to the sound of my prayer.</p>
 <p class="verse"><sup>20</sup> Blessed be God, who has not rejected my prayer or withheld from me His loving devotion!</p>
-<h3>Psalm 67</h3>
+<h3>Psalm 67 (LXX 66)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. With stringed instruments. A Psalm. A song. May God be gracious to us and bless us, and cause His face to shine upon us, Selah</p>
 <p class="verse"><sup>2</sup> that Your ways may be known on earth, Your salvation among all nations.</p>
 <p class="verse"><sup>3</sup> Let the peoples praise You, O God; let all the peoples praise You.</p>
@@ -179,7 +194,7 @@
 <p class="verse"><sup>5</sup> Let the peoples praise You, O God; let all the peoples praise You.</p>
 <p class="verse"><sup>6</sup> The earth has yielded its harvest; God, our God, blesses us.</p>
 <p class="verse"><sup>7</sup> God blesses us, that all the ends of the earth shall fear Him.</p>
-<h3>Psalm 68</h3>
+<h3>Psalm 68 (LXX 67)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. A Psalm of David. A song. God arises. His enemies are scattered, and those who hate Him flee His presence.</p>
 <p class="verse"><sup>2</sup> As smoke is blown away, You will drive them out; as wax melts before the fire, the wicked will perish in the presence of God.</p>
 <p class="verse"><sup>3</sup> But the righteous will be glad and rejoice before God; they will celebrate with joy.</p>
@@ -215,7 +230,7 @@
 <p class="verse"><sup>33</sup> to Him who rides upon the highest heavens of old; behold, His mighty voice resounds.</p>
 <p class="verse"><sup>34</sup> Ascribe the power to God, whose majesty is over Israel, whose strength is in the skies.</p>
 <p class="verse"><sup>35</sup> O God, You are awesome in Your sanctuary; the God of Israel Himself gives strength and power to His people. Blessed be God!</p>
-<h3>Psalm 69</h3>
+<h3>Psalm 69 (LXX 68)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. To the tune of “Lilies.” Of David. Save me, O God, for the waters are up to my neck.</p>
 <p class="verse"><sup>2</sup> I have sunk into the miry depths, where there is no footing; I have drifted into deep waters, where the flood engulfs me.</p>
 <p class="verse"><sup>3</sup> I am weary from my crying; my throat is parched. My eyes fail, looking for my God.</p>
@@ -252,46 +267,37 @@
 <p class="verse"><sup>34</sup> Let heaven and earth praise Him, the seas and everything that moves in them.</p>
 <p class="verse"><sup>35</sup> For God will save Zion and rebuild the cities of Judah, that they may dwell there and possess it.</p>
 <p class="verse"><sup>36</sup> The descendants of His servants will inherit it, and those who love His name will settle in it.</p>
-<h3>Psalm 70</h3>
+<h3>Psalm 70 (LXX 69)</h3>
 <p class="verse"><sup>1</sup> For the choirmaster. Of David. To bring remembrance. Make haste, O God, to deliver me! Hurry, O LORD, to help me!</p>
 <p class="verse"><sup>2</sup> May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated.</p>
 <p class="verse"><sup>3</sup> May those who say, “Aha, aha!” retreat because of their shame.</p>
 <p class="verse"><sup>4</sup> May all who seek You rejoice and be glad in You; may those who love Your salvation always say, “Let God be magnified!”</p>
 <p class="verse"><sup>5</sup> But I am poor and needy; hurry to me, O God. You are my help and my deliverer; O LORD, do not delay.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 69</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 69 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-68.html">← Day 68</a><a href="index.html">All days</a><a class="nav-next" href="day-70.html">Day 70 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-69-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>

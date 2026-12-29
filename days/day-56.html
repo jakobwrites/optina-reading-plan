@@ -7,29 +7,10 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#7a1f2b">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=2">
-  <script src="../theme.js?v=2"></script>
-  <style>
-    .day-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 0.2rem 0 0; font-family: var(--display); font-size: 1.15rem; }
-    .day-nav a { color: var(--burgundy); }
-    .reading { margin: 1.6rem 0 0; }
-    .reading h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
-    .reading h2 .kind { display: block; color: var(--gold); font-family: var(--display); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
-    .reading h3 { margin: 1.1rem 0 0.35rem; color: var(--burgundy); font-size: 1.25rem; }
-    .verse { margin: 0.35rem 0; font-size: 1.12rem; line-height: 1.45; }
-    .verse sup { margin-right: 0.28rem; color: var(--gold); font-family: var(--display); font-size: 0.72rem; font-weight: 600; }
-    .notes { margin-top: 1.8rem; }
-    .notes label { display: block; margin-bottom: 0.35rem; font-family: var(--display); font-size: 1.35rem; }
-    .notes textarea { display: block; width: 100%; min-height: 9rem; padding: 0.7rem 0.8rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet); color: var(--ink); font-family: var(--serif); font-size: 1.12rem; line-height: 1.4; resize: vertical; }
-    .notes .button { margin-top: 0.7rem; }
-    .day-list { list-style: none; margin: 0; padding: 0; }
-    .day-list li { margin: 0.55rem 0; }
-    .day-list a { color: var(--burgundy); text-decoration: none; }
-    .day-list .when { display: block; font-family: var(--display); font-size: 1.2rem; }
-    .day-list .pericope { display: block; color: var(--ink); }
-</style>
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="../theme.js?v=3"></script>
 </head>
-<body>
+<body data-page="day" data-day="56" data-default-kathisma="16">
   <a class="skip" href="#reading">Skip to the reading</a>
   <div class="sheet">
     <span class="corner tl" aria-hidden="true"></span>
@@ -39,14 +20,20 @@
     <header class="banner">
       <h1>
         <span class="title-main">Day 56</span>
-        <span class="title-rest">Luke 12 · Colossians 1-2 · Kathisma 16</span>
+        <span id="day-subtitle" class="title-rest">Luke 12 · Colossians 1–2 · Kathisma 16</span>
       </h1>
-      <p class="day-nav"><a href="day-55.html">Day 55</a><a href="index.html">All days</a><a href="day-57.html">Day 57</a></p>
+      <nav class="day-nav" aria-label="Day navigation"><a class="nav-prev" href="day-55.html">← Day 55</a><a href="index.html">All days</a><a class="nav-next" href="day-57.html">Day 57 →</a></nav>
+      <nav class="section-jump" aria-label="Jump to section">
+        <a href="#gospel">Gospel</a>
+        <a href="#apostol">Apostol</a>
+        <a href="#psalter">Psalter</a>
+        <a href="#notes-section">Notes</a>
+      </nav>
     </header>
     <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="reading">
-      <section class="reading">
-<h2><span class="kind">Gospel</span> Luke 12</h2>
+      <section id="gospel" class="reading">
+        <h2><span class="kind">Gospel</span> Luke 12</h2>
 <p class="verse"><sup>1</sup> In the meantime, a crowd of many thousands had gathered, so that they were trampling one another. Jesus began to speak first to His disciples: “Beware of the leaven of the Pharisees, which is hypocrisy.</p>
 <p class="verse"><sup>2</sup> There is nothing concealed that will not be disclosed, and nothing hidden that will not be made known.</p>
 <p class="verse"><sup>3</sup> What you have spoken in the dark will be heard in the daylight, and what you have whispered in the inner rooms will be proclaimed from the housetops.</p>
@@ -106,8 +93,9 @@
 <p class="verse"><sup>57</sup> And why don’t you judge for yourselves what is right?</p>
 <p class="verse"><sup>58</sup> Make every effort to reconcile with your adversary while you are on your way to the magistrate. Otherwise, he may drag you off to the judge, and the judge may hand you over to the officer, and the officer may throw you into prison.</p>
 <p class="verse"><sup>59</sup> I tell you, you will not get out until you have paid the very last penny.”</p>
-</section><section class="reading">
-<h2><span class="kind">Apostol</span> Colossians 1-2</h2>
+      </section>
+      <section id="apostol" class="reading">
+        <h2><span class="kind">Apostol</span> Colossians 1–2</h2>
 <h3>Colossians 1</h3>
 <p class="verse"><sup>1</sup> Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother,</p>
 <p class="verse"><sup>2</sup> To the saints and faithful brothers in Christ at Colossae: Grace and peace to you from God our Father.</p>
@@ -162,9 +150,36 @@
 <p class="verse"><sup>21</sup> “Do not handle, do not taste, do not touch!”?</p>
 <p class="verse"><sup>22</sup> These will all perish with use, because they are based on human commands and teachings.</p>
 <p class="verse"><sup>23</sup> Such restrictions indeed have an appearance of wisdom, with their self-prescribed worship, their false humility, and their harsh treatment of the body; but they are of no value against the indulgence of the flesh.</p>
-</section><section class="reading">
-<h2><span class="kind">Psalter</span> Kathisma 16 · Psalms 110–118</h2>
-<h3>Psalm 110</h3>
+      </section>
+      <section id="psalter" class="reading">
+        <h2 id="psalter-heading"><span class="kind">Psalter</span> Kathisma 16 · Psalms 109–117 LXX (Psalms 110–118 BSB)</h2>
+        <div class="kathisma-switcher">
+          <label for="kathisma-select">Psalter cycle:</label>
+          <select id="kathisma-select" name="kathisma" aria-label="Choose kathisma">
+            <option value="1">Kathisma 1 — Psalms 1–8</option>
+            <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+            <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+            <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+            <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+            <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+            <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+            <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+            <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+            <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+            <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+            <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+            <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+            <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+            <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+            <option value="16" selected>Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+            <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+            <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+            <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+            <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+          </select>
+        </div>
+        <div id="psalter-body">
+<h3>Psalm 110 (LXX 109)</h3>
 <p class="verse"><sup>1</sup> A Psalm of David. The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”</p>
 <p class="verse"><sup>2</sup> The LORD extends Your mighty scepter from Zion: “Rule in the midst of Your enemies.”</p>
 <p class="verse"><sup>3</sup> Your people shall be willing on Your day of battle. Arrayed in holy splendor, from the womb of the dawn, to You belongs the dew of Your youth.</p>
@@ -172,7 +187,7 @@
 <p class="verse"><sup>5</sup> The Lord is at Your right hand; He will crush kings in the day of His wrath.</p>
 <p class="verse"><sup>6</sup> He will judge the nations, heaping up the dead; He will crush the leaders far and wide.</p>
 <p class="verse"><sup>7</sup> He will drink from the brook by the road; therefore He will lift up His head.</p>
-<h3>Psalm 111</h3>
+<h3>Psalm 111 (LXX 110)</h3>
 <p class="verse"><sup>1</sup> Hallelujah! I will give thanks to the LORD with all my heart in the council of the upright and in the assembly.</p>
 <p class="verse"><sup>2</sup> Great are the works of the LORD; they are pondered by all who delight in them.</p>
 <p class="verse"><sup>3</sup> Splendid and majestic is His work; His righteousness endures forever.</p>
@@ -183,7 +198,7 @@
 <p class="verse"><sup>8</sup> They are upheld forever and ever, enacted in truth and uprightness.</p>
 <p class="verse"><sup>9</sup> He has sent redemption to His people; He has ordained His covenant forever; holy and awesome is His name.</p>
 <p class="verse"><sup>10</sup> The fear of the LORD is the beginning of wisdom; all who follow His precepts gain rich understanding. His praise endures forever!</p>
-<h3>Psalm 112</h3>
+<h3>Psalm 112 (LXX 111)</h3>
 <p class="verse"><sup>1</sup> Hallelujah! Blessed is the man who fears the LORD, who greatly delights in His commandments.</p>
 <p class="verse"><sup>2</sup> His descendants will be mighty in the land; the generation of the upright will be blessed.</p>
 <p class="verse"><sup>3</sup> Wealth and riches are in his house, and his righteousness endures forever.</p>
@@ -194,7 +209,7 @@
 <p class="verse"><sup>8</sup> His heart is assured; he does not fear, until he looks in triumph on his foes.</p>
 <p class="verse"><sup>9</sup> He has scattered abroad his gifts to the poor; his righteousness endures forever; his horn will be lifted high in honor.</p>
 <p class="verse"><sup>10</sup> The wicked man will see and be grieved; he will gnash his teeth and waste away; the desires of the wicked will perish.</p>
-<h3>Psalm 113</h3>
+<h3>Psalm 113 (LXX 112)</h3>
 <p class="verse"><sup>1</sup> Hallelujah! Give praise, O servants of the LORD; praise the name of the LORD.</p>
 <p class="verse"><sup>2</sup> Blessed be the name of the LORD both now and forevermore.</p>
 <p class="verse"><sup>3</sup> From where the sun rises to where it sets, the name of the LORD is praised.</p>
@@ -204,7 +219,7 @@
 <p class="verse"><sup>7</sup> He raises the poor from the dust and lifts the needy from the dump</p>
 <p class="verse"><sup>8</sup> to seat them with nobles, with the princes of His people.</p>
 <p class="verse"><sup>9</sup> He settles the barren woman in her home as a joyful mother to her children. Hallelujah!</p>
-<h3>Psalm 114</h3>
+<h3>Psalm 114 (LXX 113a)</h3>
 <p class="verse"><sup>1</sup> When Israel departed from Egypt, the house of Jacob from a people of foreign tongue,</p>
 <p class="verse"><sup>2</sup> Judah became God’s sanctuary, Israel His dominion.</p>
 <p class="verse"><sup>3</sup> The sea observed and fled; the Jordan turned back;</p>
@@ -213,7 +228,7 @@
 <p class="verse"><sup>6</sup> O mountains, that you skipped like rams, O hills, like lambs?</p>
 <p class="verse"><sup>7</sup> Tremble, O earth, at the presence of the Lord, at the presence of the God of Jacob,</p>
 <p class="verse"><sup>8</sup> who turned the rock into a pool, the flint into a fountain of water!</p>
-<h3>Psalm 115</h3>
+<h3>Psalm 115 (LXX 113b)</h3>
 <p class="verse"><sup>1</sup> Not to us, O LORD, not to us, but to Your name be the glory, because of Your loving devotion, because of Your faithfulness.</p>
 <p class="verse"><sup>2</sup> Why should the nations say, “Where is their God?”</p>
 <p class="verse"><sup>3</sup> Our God is in heaven; He does as He pleases.</p>
@@ -232,7 +247,7 @@
 <p class="verse"><sup>16</sup> The highest heavens belong to the LORD, but the earth He has given to mankind.</p>
 <p class="verse"><sup>17</sup> It is not the dead who praise the LORD, nor any who descend into silence.</p>
 <p class="verse"><sup>18</sup> But it is we who will bless the LORD, both now and forevermore. Hallelujah!</p>
-<h3>Psalm 116</h3>
+<h3>Psalm 116 (LXX 114–115)</h3>
 <p class="verse"><sup>1</sup> I love the LORD, for He has heard my voice—my appeal for mercy.</p>
 <p class="verse"><sup>2</sup> Because He has inclined His ear to me, I will call on Him as long as I live.</p>
 <p class="verse"><sup>3</sup> The ropes of death entangled me; the anguish of Sheol overcame me; I was confronted by trouble and sorrow.</p>
@@ -252,10 +267,10 @@
 <p class="verse"><sup>17</sup> I will offer to You a sacrifice of thanksgiving and call on the name of the LORD.</p>
 <p class="verse"><sup>18</sup> I will fulfill my vows to the LORD in the presence of all His people,</p>
 <p class="verse"><sup>19</sup> in the courts of the LORD’s house, in your midst, O Jerusalem. Hallelujah!</p>
-<h3>Psalm 117</h3>
+<h3>Psalm 117 (LXX 116)</h3>
 <p class="verse"><sup>1</sup> Praise the LORD, all you nations! Extol Him, all you peoples!</p>
 <p class="verse"><sup>2</sup> For great is His loving devotion toward us, and the faithfulness of the LORD endures forever. Hallelujah!</p>
-<h3>Psalm 118</h3>
+<h3>Psalm 118 (LXX 117)</h3>
 <p class="verse"><sup>1</sup> Give thanks to the LORD, for He is good; His loving devotion endures forever.</p>
 <p class="verse"><sup>2</sup> Let Israel say, “His loving devotion endures forever.”</p>
 <p class="verse"><sup>3</sup> Let the house of Aaron say, “His loving devotion endures forever.”</p>
@@ -285,40 +300,31 @@
 <p class="verse"><sup>27</sup> The LORD is God; He has made His light to shine upon us. Bind the festal sacrifice with cords to the horns of the altar.</p>
 <p class="verse"><sup>28</sup> You are my God, and I will give You thanks. You are my God, and I will exalt You.</p>
 <p class="verse"><sup>29</sup> Give thanks to the LORD, for He is good; His loving devotion endures forever.</p>
-</section>
-      <section class="notes" aria-labelledby="notes-heading">
+        </div>
+      </section>
+      <section id="notes-section" class="notes" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Notes</h2>
         <form id="notes-form">
-          <label for="notes">For this day</label>
-          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. It is saved on this phone only."></textarea>
-          <button type="submit" class="button">Save note</button>
+          <label for="notes">For Day 56</label>
+          <textarea id="notes" name="notes" autocomplete="off" placeholder="Write here. Saved automatically on this device."></textarea>
+          <div class="notes-actions">
+            <button type="submit" class="button">Save note</button>
+            <a href="../notes.html">View all notes</a>
+          </div>
           <p id="notes-status" class="hint" role="status"></p>
         </form>
       </section>
+      <div class="day-nav-bottom">
+        <button type="button" id="done-btn" class="done-btn" aria-pressed="false">Mark Day 56 read</button>
+        <nav class="day-nav" aria-label="Bottom day navigation"><a class="nav-prev" href="day-55.html">← Day 55</a><a href="index.html">All days</a><a class="nav-next" href="day-57.html">Day 57 →</a></nav>
+      </div>
     </main>
     <footer>
       <p>Scripture from the Berean Standard Bible, dedicated to the public domain. <a href="https://berean.bible/">berean.bible</a></p>
-      <p><a href="index.html">All days</a> · <a href="../">Calendar</a></p>
+      <p><a href="../index.html">Home</a> · <a href="index.html">All days</a> · <a href="../kathismata/index.html">Kathismata</a> · <a href="../notes.html">My notes</a></p>
     </footer>
   </div>
-  <script>
-    (function () {
-      var key = "optina-test-day-56-notes";
-      var box = document.getElementById("notes");
-      var status = document.getElementById("notes-status");
-      var form = document.getElementById("notes-form");
-      try { box.value = localStorage.getItem(key) || ""; }
-      catch (err) { status.textContent = "Notes cannot be saved in this browser."; }
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        try {
-          localStorage.setItem(key, box.value);
-          status.textContent = "Saved on this phone.";
-        } catch (err) {
-          status.textContent = "Could not save the note.";
-        }
-      });
-    })();
-  </script>
+  <script src="../data/plan-meta.js?v=3"></script>
+  <script src="../reader.js?v=3"></script>
 </body>
 </html>
