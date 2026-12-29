@@ -1,0 +1,10 @@
+android/build/
+android/out/
+android/assets/
+android/*.jks
+android/*.keystore
+android/res/mipmap-mdpi/
+android/res/mipmap-hdpi/
+android/res/mipmap-xhdpi/
+android/res/mipmap-xxhdpi/
+android/res/mipmap-xxxhdpi/

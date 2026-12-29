@@ -13,11 +13,16 @@ An offline-ready daily Scripture reader for the Optina Monastery rule:
 - **Progress & auto-saving notes:** mark days read, write notes that save automatically on your device, and view, copy, export, or restore all notes from `notes.html`.
 - **Offline PWA:** save all 89 days and 20 kathismata for offline reading in the browser, or build the standalone Android APK.
 
-## Live Site
+## Live Site & Android APK
 
-**https://jakobwrites.github.io/optina-reading-plan/**
+- **Web (GitHub Pages):** https://jakobwrites.github.io/optina-reading-plan/
+- **Android APK:** download the latest signed `.apk` from [GitHub Releases](https://github.com/jakobwrites/optina-reading-plan/releases).
 
-Plain static HTML, CSS, and JavaScript served directly from `main` via GitHub Pages (with `.nojekyll`).
+To build the Android APK from source (`android/`):
+
+```bash
+OPTINA_KEYSTORE=/path/to/optina-release.jks OPTINA_KEY_PASS=... bash android/build.sh
+```
 
 ## Regenerating Pages
 
