@@ -5,28 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Notes — Optina Rule</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#7a1f2b">
+  <meta name="theme-color" content="#8c3a2b">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="theme.js?v=3"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="theme.js?v=4"></script>
 </head>
 <body data-page="notes">
   <a class="skip" href="#notes-main">Skip to notes</a>
-  <div class="sheet">
-    <span class="corner tl" aria-hidden="true"></span>
-    <span class="corner tr" aria-hidden="true"></span>
-    <span class="corner bl" aria-hidden="true"></span>
-    <span class="corner br" aria-hidden="true"></span>
-    <header class="banner">
-      <h1><span class="title-main">My Notes</span><span class="title-rest">Saved on this device</span></h1>
-      <nav class="day-nav" aria-label="Page navigation">
+  <div class="page page-narrow">
+    <header class="masthead">
+      <div class="masthead-tools"></div>
+      <div class="masthead-brand">
+        <svg class="masthead-cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+              <line x1="32" y1="4" x2="32" y2="100"/>
+              <line x1="18.6" y1="16.4" x2="45.4" y2="16.4"/>
+              <line x1="4.2" y1="33.7" x2="59.8" y2="33.7"/>
+              <line x1="16.2" y1="71.6" x2="47.8" y2="79.2"/>
+            </g>
+          </svg>
+        <a class="masthead-title" href="index.html">The Optina Rule</a>
+      </div>
+      <nav class="masthead-nav" aria-label="Primary navigation">
         <a href="index.html">Home</a>
-        <a href="days/index.html">All 89 days</a>
+        <a href="days/index.html">All 89 Days</a>
         <a href="kathismata/index.html">Kathismata</a>
+        <a href="notes.html" aria-current="page">My Notes</a>
+        <a class="web-only" href="days/all.html">Full Text</a>
       </nav>
     </header>
-    <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
     <main id="notes-main">
+      <div class="page-header">
+        <p class="kicker">Personal Journal</p>
+        <h1>My Notes</h1>
+        <p class="page-subtitle">Saved automatically on this device. Export or back up anytime.</p>
+      </div>
       <div class="btn-row">
         <button type="button" id="share-notes" class="button apk-only">Share notes</button>
         <button type="button" id="export-md" class="button button-secondary web-only">Export Markdown</button>
@@ -35,14 +48,15 @@
         <label class="button button-secondary" for="import-json">Restore JSON<input id="import-json" type="file" accept=".json,application/json" class="visually-hidden"></label>
       </div>
       <p id="notes-io-status" class="hint" role="status"></p>
-      <p id="notes-empty" class="intro">No notes saved yet. Open any reading day to write a note at the bottom of the page.</p>
+      <p id="notes-empty" class="hero-deck">No notes saved yet. Open any reading day to write a note at the bottom of the page.</p>
       <ol id="notes-list" class="notes-list"></ol>
     </main>
     <footer>
       <p><a href="index.html">Home</a> · <a href="days/index.html">All 89 days</a></p>
+      <p>Notes stay on this device.</p>
     </footer>
   </div>
-  <script src="data/plan-meta.js?v=3"></script>
-  <script src="reader.js?v=3"></script>
+  <script src="data/plan-meta.js?v=4"></script>
+  <script src="reader.js?v=4"></script>
 </body>
 </html>

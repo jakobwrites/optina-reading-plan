@@ -6,7 +6,7 @@
   var FONT_KEY = 'optina-font-size';
   var FONT_STEPS = ['xs', 'sm', 'md', 'lg', 'xl'];
   var DEFAULT_FONT = 'sm';
-  var LIGHT_META = '#7a1f2b';
+  var LIGHT_META = '#8c3a2b';
   var DARK_META = '#000000';
   var SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -129,7 +129,6 @@
     var wrap = document.createElement('div');
     wrap.className = 'sheet-tools';
 
-    /* Font size controls */
     var fontGroup = document.createElement('div');
     fontGroup.className = 'font-controls';
     fontGroup.setAttribute('role', 'group');
@@ -172,7 +171,6 @@
     fontGroup.appendChild(decBtn);
     fontGroup.appendChild(incBtn);
 
-    /* Day / Night toggle */
     var button = document.createElement('button');
     button.type = 'button';
     button.className = 'theme-toggle';
@@ -193,8 +191,8 @@
     var sun = svgEl('svg', {
       'class': 'theme-icon theme-icon-sun',
       viewBox: '0 0 24 24',
-      width: '14',
-      height: '14',
+      width: '13',
+      height: '13',
       focusable: 'false'
     });
     sun.appendChild(svgEl('circle', { cx: '12', cy: '12', r: '4.2' }));
@@ -205,8 +203,8 @@
     var moon = svgEl('svg', {
       'class': 'theme-icon theme-icon-moon',
       viewBox: '0 0 24 24',
-      width: '14',
-      height: '14',
+      width: '13',
+      height: '13',
       focusable: 'false'
     });
     moon.appendChild(svgEl('path', {
@@ -240,17 +238,17 @@
       applyFont(document.documentElement.getAttribute('data-font-size') || readSavedFont());
       return;
     }
-    var sheet = document.querySelector('.sheet') || document.body;
-    if (!sheet) return;
-    var anchor = sheet.firstElementChild;
-    while (anchor && anchor.classList.contains('corner')) {
-      anchor = anchor.nextElementSibling;
+    var slot = document.querySelector('.masthead-tools');
+    if (slot) {
+      slot.appendChild(buildToolbar());
+    } else {
+      var container = document.querySelector('.page') || document.body;
+      if (!container) return;
+      container.insertBefore(buildToolbar(), container.firstElementChild);
     }
-    sheet.insertBefore(buildToolbar(), anchor);
     syncFontButtons(document.documentElement.getAttribute('data-font-size') || DEFAULT_FONT);
   }
 
-  /* Apply immediately while in <head> to prevent any flash. */
   applyTheme(resolveInitialTheme(), false);
   applyFont(readSavedFont());
 

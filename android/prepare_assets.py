@@ -72,8 +72,14 @@ def copy_assets() -> None:
 
     dst_fonts = WWW / "fonts"
     dst_fonts.mkdir(parents=True, exist_ok=True)
-    for font in sorted((REPO / "fonts").glob("*.woff2")):
-        shutil.copy2(font, dst_fonts / font.name)
+    active_fonts = [
+        "cormorant-garamond-normal-600.woff2",
+        "newsreader-normal-400-600.woff2",
+        "newsreader-italic-400-600.woff2",
+        "inter-normal-400-600.woff2",
+    ]
+    for font_name in active_fonts:
+        shutil.copy2(REPO / "fonts" / font_name, dst_fonts / font_name)
 
     # Copy all 89 day pages + index.html; omit 2.6 MB all.html from the APK.
     dst_days = WWW / "days"

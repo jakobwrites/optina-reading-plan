@@ -165,10 +165,21 @@
     return d.g + ' · ' + d.a + ' · Kathisma ' + kathisma;
   }
 
+  function formatKathismaDesc(kathisma) {
+    var meta = getMeta();
+    var km = meta.kathismata[String(kathisma)];
+    if (!km) return 'Kathisma ' + kathisma;
+    if (km.lxx === km.bsb) return 'Kathisma ' + kathisma + ' (' + km.lxx + ')';
+    return 'Kathisma ' + kathisma + ' (' + km.lxx + ' LXX · ' + km.bsb + ' BSB)';
+  }
+
   /* ---- HOME PAGE ---- */
   function initHome() {
     var link = document.getElementById('continue-link');
-    var metaEl = document.getElementById('continue-meta');
+    var navToday = document.getElementById('nav-today');
+    var kickerEl = document.getElementById('hero-kicker');
+    var headlineEl = document.getElementById('hero-headline');
+    var deckEl = document.getElementById('continue-meta');
     var progressEl = document.getElementById('progress-line');
     var daySelect = document.getElementById('day-jump');
     var kSelect = document.getElementById('kathisma-jump');
@@ -179,6 +190,7 @@
     var planForm = document.getElementById('plan-form');
     var clearBtn = document.getElementById('plan-clear');
     var planStatus = document.getElementById('plan-status');
+    var meta = getMeta();
 
     function syncHome() {
       var plan = loadPlan();
@@ -191,14 +203,17 @@
         var today = computeToday(plan);
         activeDay = today.day;
         activeK = today.kathisma;
-        link.href = dayUrl(activeDay, activeK, 'days/');
+        var targetUrl = dayUrl(activeDay, activeK, 'days/');
+        link.href = targetUrl;
+        if (navToday) navToday.href = targetUrl;
         if (today.future) {
-          link.textContent = 'Open Day 1 (starts ' + formatDisplayDate(today.startDate) + ')';
+          if (kickerEl) kickerEl.textContent = 'Begins ' + formatDisplayDate(today.startDate) + ' · Day 1 · Kathisma ' + activeK;
+          link.textContent = 'Open Day 1 →';
         } else {
-          link.textContent = 'Today: Day ' + activeDay + ' · Kathisma ' + activeK;
+          var cycleTag = today.cycle > 1 ? ('Cycle ' + today.cycle + ' · ') : '';
+          if (kickerEl) kickerEl.textContent = 'Today’s Reading · ' + cycleTag + 'Day ' + activeDay + ' · Kathisma ' + activeK;
+          link.textContent = 'Open Today’s Reading →';
         }
-        var extra = today.cycle > 1 ? (' · Cycle ' + today.cycle) : '';
-        metaEl.textContent = formatPericope(activeDay, activeK) + extra;
         if (planSummary) {
           planSummary.textContent = 'Start date: ' + formatDisplayDate(plan.startDate) + ' (K' + plan.startKathisma + ')';
         }
@@ -209,15 +224,29 @@
         activeDay = clampInt(storageGet(LAST_DAY_KEY), 1, 89, 1);
         var defaultK = ((activeDay - 1) % 20) + 1;
         activeK = clampInt(storageGet(LAST_K_KEY), 1, 20, defaultK);
-        link.href = dayUrl(activeDay, activeK, 'days/');
-        link.textContent = (activeDay > 1 || activeK !== 1)
-          ? ('Continue Day ' + activeDay + ' · Kathisma ' + activeK)
-          : 'Open Day 1';
-        metaEl.textContent = formatPericope(activeDay, activeK);
+        var url = dayUrl(activeDay, activeK, 'days/');
+        link.href = url;
+        if (navToday) navToday.href = url;
+        var isResuming = activeDay > 1 || activeK !== 1;
+        if (kickerEl) {
+          kickerEl.textContent = (isResuming ? 'Continue Reading' : 'Daily Reading') + ' · Day ' + activeDay + ' · Kathisma ' + activeK;
+        }
+        link.textContent = isResuming ? ('Continue Day ' + activeDay + ' →') : 'Open Day 1 →';
         if (planSummary) planSummary.textContent = 'Set a start date (syncs 89-day & 20-day cycles)';
         if (startInput && !startInput.value) startInput.value = todayISO();
         if (startKSelect) startKSelect.value = '1';
         if (clearBtn) clearBtn.hidden = true;
+      }
+
+      var dayInfo = meta.days[String(activeDay)];
+      if (headlineEl && dayInfo) {
+        headlineEl.textContent = dayInfo.a === 'Apostol complete'
+          ? dayInfo.g
+          : (dayInfo.g + ' & ' + dayInfo.a);
+      }
+      if (deckEl) {
+        var apostolNote = dayInfo && dayInfo.a === 'Apostol complete' ? 'Apostol complete · ' : '';
+        deckEl.textContent = apostolNote + 'Paired with ' + formatKathismaDesc(activeK) + '.';
       }
 
       if (daySelect) daySelect.value = String(activeDay);
@@ -465,7 +494,6 @@
       });
     }
 
-    /* Desktop keyboard navigation: [ / ] or Left / Right arrow */
     document.addEventListener('keydown', function (event) {
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       var tag = event.target && event.target.tagName;
@@ -612,7 +640,7 @@
         var head = document.createElement('div');
         head.className = 'notes-item-head';
         var a = document.createElement('a');
-        a.href = 'days/day-' + item.day + '.html#notes';
+        a.href = 'days/day-' + item.day + '.html#notes-section';
         a.textContent = 'Day ' + item.day;
         var span = document.createElement('span');
         span.className = 'notes-item-pericope';
@@ -739,10 +767,10 @@
         './',
         'index.html',
         'notes.html',
-        'styles.css?v=3',
-        'theme.js?v=3',
-        'reader.js?v=3',
-        'data/plan-meta.js?v=3',
+        'styles.css?v=4',
+        'theme.js?v=4',
+        'reader.js?v=4',
+        'data/plan-meta.js?v=4',
         'favicon.svg',
         'days/index.html',
         'kathismata/index.html'
@@ -750,7 +778,7 @@
       for (var d = 1; d <= 89; d++) urls.push('days/day-' + d + '.html');
       for (var k = 1; k <= 20; k++) urls.push('kathismata/kathisma-' + k + '.html');
 
-      caches.open('optina-reader-v3').then(function (cache) {
+      caches.open('optina-reader-v4').then(function (cache) {
         var done = 0;
         var failed = 0;
         function next(idx) {

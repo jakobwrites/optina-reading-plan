@@ -5,263 +5,299 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Optina Rule for Reading Scripture</title>
   <meta name="description" content="Read the Optina Monastery daily Scripture rule offline: the New Testament every 89 days and one kathisma of the Psalter every day.">
-  <meta name="theme-color" content="#7a1f2b">
+  <meta name="theme-color" content="#8c3a2b">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="theme.js?v=3"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="theme.js?v=4"></script>
 </head>
 <body data-page="home">
-  <a class="skip" href="#read-heading">Skip to today’s reading</a>
-  <div class="sheet">
-    <span class="corner tl" aria-hidden="true"></span>
-    <span class="corner tr" aria-hidden="true"></span>
-    <span class="corner bl" aria-hidden="true"></span>
-    <span class="corner br" aria-hidden="true"></span>
-
-    <header class="banner">
-      <svg class="cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
-        <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4.2">
-          <line x1="32" y1="2" x2="32" y2="98"/>
-          <line x1="18.6" y1="15.4" x2="45.4" y2="15.4"/>
-          <line x1="3.2" y1="32.7" x2="60.8" y2="32.7"/>
-          <line x1="15.7" y1="71.1" x2="48.3" y2="78.8"/>
-        </g>
-      </svg>
-      <h1>
-        <span class="title-main">The Optina Rule</span>
-        <span class="title-rest">for Reading Scripture</span>
-      </h1>
-      <p class="lede">The New Testament every 89 days · the Psalter every 20 days</p>
+  <a class="skip" href="#hero-headline">Skip to today’s reading</a>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-tools"></div>
+      <div class="masthead-brand">
+        <svg class="masthead-cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+              <line x1="32" y1="4" x2="32" y2="100"/>
+              <line x1="18.6" y1="16.4" x2="45.4" y2="16.4"/>
+              <line x1="4.2" y1="33.7" x2="59.8" y2="33.7"/>
+              <line x1="16.2" y1="71.6" x2="47.8" y2="79.2"/>
+            </g>
+          </svg>
+        <a class="masthead-title" href="index.html">The Optina Rule</a>
+      </div>
+      <nav class="masthead-nav" aria-label="Primary navigation">
+        <a id="nav-today" href="days/day-1.html" aria-current="page">Today’s Reading</a>
+        <a href="days/index.html">All 89 Days</a>
+        <a href="kathismata/index.html">Kathismata</a>
+        <a href="notes.html">My Notes</a>
+        <a class="web-only" href="days/all.html">Full Text</a>
+      </nav>
     </header>
-
-    <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
-
     <main>
-      <section class="howto" aria-labelledby="read-heading">
-        <h2 id="read-heading"><span>Daily Reading</span></h2>
+      <section class="hero" aria-labelledby="hero-headline">
+        <div class="hero-lead">
+          <p id="hero-kicker" class="kicker">Daily Reading · Day 1 · Kathisma 1</p>
+          <h1 id="hero-headline" class="hero-headline">Matthew 1 &amp; Acts 1–2</h1>
+          <p id="continue-meta" class="hero-deck">Paired with Kathisma 1 (Psalms 1–8).</p>
+          <p id="progress-line" class="progress-line" aria-live="polite"></p>
 
-        <a id="continue-link" class="button" href="days/day-1.html">Open Day 1</a>
-        <p id="continue-meta" class="reading-meta">Matthew 1 · Acts 1–2 · Kathisma 1</p>
-        <p id="progress-line" class="progress-line" aria-live="polite"></p>
+          <div class="hero-cta-row">
+            <a id="continue-link" class="button" href="days/day-1.html">Open Day 1 →</a>
+          </div>
 
-        <div class="jump-row">
-          <div class="field">
-            <label for="day-jump">Jump to any day</label>
-            <select id="day-jump" name="day-jump">
-              <option value="1">Day 1 — Matthew 1 · Acts 1–2</option>
-              <option value="2">Day 2 — Matthew 2 · Acts 3–4</option>
-              <option value="3">Day 3 — Matthew 3 · Acts 5–6</option>
-              <option value="4">Day 4 — Matthew 4 · Acts 7–8</option>
-              <option value="5">Day 5 — Matthew 5 · Acts 9–10</option>
-              <option value="6">Day 6 — Matthew 6 · Acts 11–12</option>
-              <option value="7">Day 7 — Matthew 7 · Acts 13–14</option>
-              <option value="8">Day 8 — Matthew 8 · Acts 15–16</option>
-              <option value="9">Day 9 — Matthew 9 · Acts 17–18</option>
-              <option value="10">Day 10 — Matthew 10 · Acts 19–20</option>
-              <option value="11">Day 11 — Matthew 11 · Acts 21–22</option>
-              <option value="12">Day 12 — Matthew 12 · Acts 23–24</option>
-              <option value="13">Day 13 — Matthew 13 · Acts 25–26</option>
-              <option value="14">Day 14 — Matthew 14 · Acts 27–28</option>
-              <option value="15">Day 15 — Matthew 15 · James 1–2</option>
-              <option value="16">Day 16 — Matthew 16 · James 3–4</option>
-              <option value="17">Day 17 — Matthew 17 · James 5; 1 Peter 1</option>
-              <option value="18">Day 18 — Matthew 18 · 1 Peter 2–3</option>
-              <option value="19">Day 19 — Matthew 19 · 1 Peter 4–5</option>
-              <option value="20">Day 20 — Matthew 20 · 2 Peter 1–2</option>
-              <option value="21">Day 21 — Matthew 21 · 2 Peter 3; 1 John 1</option>
-              <option value="22">Day 22 — Matthew 22 · 1 John 2–3</option>
-              <option value="23">Day 23 — Matthew 23 · 1 John 4–5</option>
-              <option value="24">Day 24 — Matthew 24 · 2 John 1; 3 John 1</option>
-              <option value="25">Day 25 — Matthew 25 · Jude 1; Romans 1</option>
-              <option value="26">Day 26 — Matthew 26 · Romans 2–3</option>
-              <option value="27">Day 27 — Matthew 27 · Romans 4–5</option>
-              <option value="28">Day 28 — Matthew 28 · Romans 6–7</option>
-              <option value="29">Day 29 — Mark 1 · Romans 8–9</option>
-              <option value="30">Day 30 — Mark 2 · Romans 10–11</option>
-              <option value="31">Day 31 — Mark 3 · Romans 12–13</option>
-              <option value="32">Day 32 — Mark 4 · Romans 14–15</option>
-              <option value="33">Day 33 — Mark 5 · Romans 16; 1 Corinthians 1</option>
-              <option value="34">Day 34 — Mark 6 · 1 Corinthians 2–3</option>
-              <option value="35">Day 35 — Mark 7 · 1 Corinthians 4–5</option>
-              <option value="36">Day 36 — Mark 8 · 1 Corinthians 6–7</option>
-              <option value="37">Day 37 — Mark 9 · 1 Corinthians 8–9</option>
-              <option value="38">Day 38 — Mark 10 · 1 Corinthians 10–11</option>
-              <option value="39">Day 39 — Mark 11 · 1 Corinthians 12–13</option>
-              <option value="40">Day 40 — Mark 12 · 1 Corinthians 14–15</option>
-              <option value="41">Day 41 — Mark 13 · 1 Corinthians 16; 2 Corinthians 1</option>
-              <option value="42">Day 42 — Mark 14 · 2 Corinthians 2–3</option>
-              <option value="43">Day 43 — Mark 15 · 2 Corinthians 4–5</option>
-              <option value="44">Day 44 — Mark 16 · 2 Corinthians 6–7</option>
-              <option value="45">Day 45 — Luke 1 · 2 Corinthians 8–9</option>
-              <option value="46">Day 46 — Luke 2 · 2 Corinthians 10–11</option>
-              <option value="47">Day 47 — Luke 3 · 2 Corinthians 12–13</option>
-              <option value="48">Day 48 — Luke 4 · Galatians 1–2</option>
-              <option value="49">Day 49 — Luke 5 · Galatians 3–4</option>
-              <option value="50">Day 50 — Luke 6 · Galatians 5–6</option>
-              <option value="51">Day 51 — Luke 7 · Ephesians 1–2</option>
-              <option value="52">Day 52 — Luke 8 · Ephesians 3–4</option>
-              <option value="53">Day 53 — Luke 9 · Ephesians 5–6</option>
-              <option value="54">Day 54 — Luke 10 · Philippians 1–2</option>
-              <option value="55">Day 55 — Luke 11 · Philippians 3–4</option>
-              <option value="56">Day 56 — Luke 12 · Colossians 1–2</option>
-              <option value="57">Day 57 — Luke 13 · Colossians 3–4</option>
-              <option value="58">Day 58 — Luke 14 · 1 Thessalonians 1–2</option>
-              <option value="59">Day 59 — Luke 15 · 1 Thessalonians 3–4</option>
-              <option value="60">Day 60 — Luke 16 · 1 Thessalonians 5; 2 Thessalonians 1</option>
-              <option value="61">Day 61 — Luke 17 · 2 Thessalonians 2–3</option>
-              <option value="62">Day 62 — Luke 18 · 1 Timothy 1–2</option>
-              <option value="63">Day 63 — Luke 19 · 1 Timothy 3–4</option>
-              <option value="64">Day 64 — Luke 20 · 1 Timothy 5–6</option>
-              <option value="65">Day 65 — Luke 21 · 2 Timothy 1–2</option>
-              <option value="66">Day 66 — Luke 22 · 2 Timothy 3–4</option>
-              <option value="67">Day 67 — Luke 23 · Titus 1–2</option>
-              <option value="68">Day 68 — Luke 24 · Titus 3; Philemon 1</option>
-              <option value="69">Day 69 — John 1 · Hebrews 1–2</option>
-              <option value="70">Day 70 — John 2 · Hebrews 3–4</option>
-              <option value="71">Day 71 — John 3 · Hebrews 5–6</option>
-              <option value="72">Day 72 — John 4 · Hebrews 7–8</option>
-              <option value="73">Day 73 — John 5 · Hebrews 9–10</option>
-              <option value="74">Day 74 — John 6 · Hebrews 11–12</option>
-              <option value="75">Day 75 — John 7 · Hebrews 13; Revelation 1</option>
-              <option value="76">Day 76 — John 8 · Revelation 2–3</option>
-              <option value="77">Day 77 — John 9 · Revelation 4–5</option>
-              <option value="78">Day 78 — John 10 · Revelation 6–7</option>
-              <option value="79">Day 79 — John 11 · Revelation 8–9</option>
-              <option value="80">Day 80 — John 12 · Revelation 10–11</option>
-              <option value="81">Day 81 — John 13 · Revelation 12–13</option>
-              <option value="82">Day 82 — John 14 · Revelation 14–15</option>
-              <option value="83">Day 83 — John 15 · Revelation 16–22</option>
-              <option value="84">Day 84 — John 16 · Apostol complete</option>
-              <option value="85">Day 85 — John 17 · Apostol complete</option>
-              <option value="86">Day 86 — John 18 · Apostol complete</option>
-              <option value="87">Day 87 — John 19 · Apostol complete</option>
-              <option value="88">Day 88 — John 20 · Apostol complete</option>
-              <option value="89">Day 89 — John 21 · Apostol complete</option>
-            </select>
+          <div class="jump-row">
+            <div class="field">
+              <label for="day-jump">Jump to any day</label>
+              <select id="day-jump" name="day-jump">
+                <option value="1">Day 1 — Matthew 1 · Acts 1–2</option>
+                <option value="2">Day 2 — Matthew 2 · Acts 3–4</option>
+                <option value="3">Day 3 — Matthew 3 · Acts 5–6</option>
+                <option value="4">Day 4 — Matthew 4 · Acts 7–8</option>
+                <option value="5">Day 5 — Matthew 5 · Acts 9–10</option>
+                <option value="6">Day 6 — Matthew 6 · Acts 11–12</option>
+                <option value="7">Day 7 — Matthew 7 · Acts 13–14</option>
+                <option value="8">Day 8 — Matthew 8 · Acts 15–16</option>
+                <option value="9">Day 9 — Matthew 9 · Acts 17–18</option>
+                <option value="10">Day 10 — Matthew 10 · Acts 19–20</option>
+                <option value="11">Day 11 — Matthew 11 · Acts 21–22</option>
+                <option value="12">Day 12 — Matthew 12 · Acts 23–24</option>
+                <option value="13">Day 13 — Matthew 13 · Acts 25–26</option>
+                <option value="14">Day 14 — Matthew 14 · Acts 27–28</option>
+                <option value="15">Day 15 — Matthew 15 · James 1–2</option>
+                <option value="16">Day 16 — Matthew 16 · James 3–4</option>
+                <option value="17">Day 17 — Matthew 17 · James 5; 1 Peter 1</option>
+                <option value="18">Day 18 — Matthew 18 · 1 Peter 2–3</option>
+                <option value="19">Day 19 — Matthew 19 · 1 Peter 4–5</option>
+                <option value="20">Day 20 — Matthew 20 · 2 Peter 1–2</option>
+                <option value="21">Day 21 — Matthew 21 · 2 Peter 3; 1 John 1</option>
+                <option value="22">Day 22 — Matthew 22 · 1 John 2–3</option>
+                <option value="23">Day 23 — Matthew 23 · 1 John 4–5</option>
+                <option value="24">Day 24 — Matthew 24 · 2 John 1; 3 John 1</option>
+                <option value="25">Day 25 — Matthew 25 · Jude 1; Romans 1</option>
+                <option value="26">Day 26 — Matthew 26 · Romans 2–3</option>
+                <option value="27">Day 27 — Matthew 27 · Romans 4–5</option>
+                <option value="28">Day 28 — Matthew 28 · Romans 6–7</option>
+                <option value="29">Day 29 — Mark 1 · Romans 8–9</option>
+                <option value="30">Day 30 — Mark 2 · Romans 10–11</option>
+                <option value="31">Day 31 — Mark 3 · Romans 12–13</option>
+                <option value="32">Day 32 — Mark 4 · Romans 14–15</option>
+                <option value="33">Day 33 — Mark 5 · Romans 16; 1 Corinthians 1</option>
+                <option value="34">Day 34 — Mark 6 · 1 Corinthians 2–3</option>
+                <option value="35">Day 35 — Mark 7 · 1 Corinthians 4–5</option>
+                <option value="36">Day 36 — Mark 8 · 1 Corinthians 6–7</option>
+                <option value="37">Day 37 — Mark 9 · 1 Corinthians 8–9</option>
+                <option value="38">Day 38 — Mark 10 · 1 Corinthians 10–11</option>
+                <option value="39">Day 39 — Mark 11 · 1 Corinthians 12–13</option>
+                <option value="40">Day 40 — Mark 12 · 1 Corinthians 14–15</option>
+                <option value="41">Day 41 — Mark 13 · 1 Corinthians 16; 2 Corinthians 1</option>
+                <option value="42">Day 42 — Mark 14 · 2 Corinthians 2–3</option>
+                <option value="43">Day 43 — Mark 15 · 2 Corinthians 4–5</option>
+                <option value="44">Day 44 — Mark 16 · 2 Corinthians 6–7</option>
+                <option value="45">Day 45 — Luke 1 · 2 Corinthians 8–9</option>
+                <option value="46">Day 46 — Luke 2 · 2 Corinthians 10–11</option>
+                <option value="47">Day 47 — Luke 3 · 2 Corinthians 12–13</option>
+                <option value="48">Day 48 — Luke 4 · Galatians 1–2</option>
+                <option value="49">Day 49 — Luke 5 · Galatians 3–4</option>
+                <option value="50">Day 50 — Luke 6 · Galatians 5–6</option>
+                <option value="51">Day 51 — Luke 7 · Ephesians 1–2</option>
+                <option value="52">Day 52 — Luke 8 · Ephesians 3–4</option>
+                <option value="53">Day 53 — Luke 9 · Ephesians 5–6</option>
+                <option value="54">Day 54 — Luke 10 · Philippians 1–2</option>
+                <option value="55">Day 55 — Luke 11 · Philippians 3–4</option>
+                <option value="56">Day 56 — Luke 12 · Colossians 1–2</option>
+                <option value="57">Day 57 — Luke 13 · Colossians 3–4</option>
+                <option value="58">Day 58 — Luke 14 · 1 Thessalonians 1–2</option>
+                <option value="59">Day 59 — Luke 15 · 1 Thessalonians 3–4</option>
+                <option value="60">Day 60 — Luke 16 · 1 Thessalonians 5; 2 Thessalonians 1</option>
+                <option value="61">Day 61 — Luke 17 · 2 Thessalonians 2–3</option>
+                <option value="62">Day 62 — Luke 18 · 1 Timothy 1–2</option>
+                <option value="63">Day 63 — Luke 19 · 1 Timothy 3–4</option>
+                <option value="64">Day 64 — Luke 20 · 1 Timothy 5–6</option>
+                <option value="65">Day 65 — Luke 21 · 2 Timothy 1–2</option>
+                <option value="66">Day 66 — Luke 22 · 2 Timothy 3–4</option>
+                <option value="67">Day 67 — Luke 23 · Titus 1–2</option>
+                <option value="68">Day 68 — Luke 24 · Titus 3; Philemon 1</option>
+                <option value="69">Day 69 — John 1 · Hebrews 1–2</option>
+                <option value="70">Day 70 — John 2 · Hebrews 3–4</option>
+                <option value="71">Day 71 — John 3 · Hebrews 5–6</option>
+                <option value="72">Day 72 — John 4 · Hebrews 7–8</option>
+                <option value="73">Day 73 — John 5 · Hebrews 9–10</option>
+                <option value="74">Day 74 — John 6 · Hebrews 11–12</option>
+                <option value="75">Day 75 — John 7 · Hebrews 13; Revelation 1</option>
+                <option value="76">Day 76 — John 8 · Revelation 2–3</option>
+                <option value="77">Day 77 — John 9 · Revelation 4–5</option>
+                <option value="78">Day 78 — John 10 · Revelation 6–7</option>
+                <option value="79">Day 79 — John 11 · Revelation 8–9</option>
+                <option value="80">Day 80 — John 12 · Revelation 10–11</option>
+                <option value="81">Day 81 — John 13 · Revelation 12–13</option>
+                <option value="82">Day 82 — John 14 · Revelation 14–15</option>
+                <option value="83">Day 83 — John 15 · Revelation 16–22</option>
+                <option value="84">Day 84 — John 16 · Apostol complete</option>
+                <option value="85">Day 85 — John 17 · Apostol complete</option>
+                <option value="86">Day 86 — John 18 · Apostol complete</option>
+                <option value="87">Day 87 — John 19 · Apostol complete</option>
+                <option value="88">Day 88 — John 20 · Apostol complete</option>
+                <option value="89">Day 89 — John 21 · Apostol complete</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="kathisma-jump">Jump to any kathisma</label>
+              <select id="kathisma-jump" name="kathisma-jump">
+                <option value="1">Kathisma 1 — Psalms 1–8</option>
+                <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+                <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+                <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+                <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+                <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+                <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+                <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+                <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+                <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+                <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+                <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+                <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+                <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+                <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+                <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+                <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+                <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+                <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+                <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+              </select>
+            </div>
           </div>
-          <div class="field">
-            <label for="kathisma-jump">Jump to any kathisma</label>
-            <select id="kathisma-jump" name="kathisma-jump">
-              <option value="1">Kathisma 1 — Psalms 1–8</option>
-              <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
-              <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
-              <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
-              <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
-              <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
-              <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
-              <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
-              <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
-              <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
-              <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
-              <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
-              <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
-              <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
-              <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
-              <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
-              <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
-              <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
-              <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
-              <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
-            </select>
-          </div>
+
+          <details id="plan-details" class="plan-details">
+            <summary id="plan-summary">Set a start date (syncs 89-day &amp; 20-day cycles)</summary>
+            <form id="plan-form" class="plan-form-body">
+              <div class="fields">
+                <div class="field">
+                  <label for="plan-start-date">Start date</label>
+                  <input id="plan-start-date" name="start" type="date" required autocomplete="off">
+                  <p class="hint">Day 1 falls on this date and repeats every 89 days.</p>
+                </div>
+                <div class="field">
+                  <label for="plan-start-kathisma">Starting kathisma</label>
+                  <select id="plan-start-kathisma" name="kathisma" required>
+                <option value="1">Kathisma 1 — Psalms 1–8</option>
+                <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
+                <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
+                <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
+                <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
+                <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
+                <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
+                <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
+                <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
+                <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
+                <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
+                <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
+                <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
+                <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
+                <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
+                <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
+                <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
+                <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
+                <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
+                <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
+                  </select>
+                  <p class="hint">The Psalter cycles independently every 20 days.</p>
+                </div>
+              </div>
+              <div class="btn-row">
+                <button type="submit" class="button">Save start date</button>
+                <button type="button" id="plan-clear" class="button button-secondary" hidden>Clear start date</button>
+              </div>
+              <p id="plan-status" class="hint" role="status"></p>
+            </form>
+          </details>
+
+          <p class="hero-byline">Optina Monastery Rule · Berean Standard Bible · Saved on this device</p>
         </div>
 
-        <details id="plan-details" class="plan-details">
-          <summary id="plan-summary">Set a start date (syncs 89-day &amp; 20-day cycles)</summary>
-          <form id="plan-form" class="plan-form-body">
-            <div class="fields">
-              <div class="field">
-                <label for="plan-start-date">Start date</label>
-                <input id="plan-start-date" name="start" type="date" required autocomplete="off">
-                <p class="hint">Day 1 falls on this date and repeats every 89 days.</p>
-              </div>
-              <div class="field">
-                <label for="plan-start-kathisma">Starting kathisma</label>
-                <select id="plan-start-kathisma" name="kathisma" required>
-              <option value="1">Kathisma 1 — Psalms 1–8</option>
-              <option value="2">Kathisma 2 — Psalms 9–16 LXX (Psalms 9–17 BSB)</option>
-              <option value="3">Kathisma 3 — Psalms 17–23 LXX (Psalms 18–24 BSB)</option>
-              <option value="4">Kathisma 4 — Psalms 24–31 LXX (Psalms 25–32 BSB)</option>
-              <option value="5">Kathisma 5 — Psalms 32–36 LXX (Psalms 33–37 BSB)</option>
-              <option value="6">Kathisma 6 — Psalms 37–45 LXX (Psalms 38–46 BSB)</option>
-              <option value="7">Kathisma 7 — Psalms 46–54 LXX (Psalms 47–55 BSB)</option>
-              <option value="8">Kathisma 8 — Psalms 55–63 LXX (Psalms 56–64 BSB)</option>
-              <option value="9">Kathisma 9 — Psalms 64–69 LXX (Psalms 65–70 BSB)</option>
-              <option value="10">Kathisma 10 — Psalms 70–76 LXX (Psalms 71–77 BSB)</option>
-              <option value="11">Kathisma 11 — Psalms 77–84 LXX (Psalms 78–85 BSB)</option>
-              <option value="12">Kathisma 12 — Psalms 85–90 LXX (Psalms 86–91 BSB)</option>
-              <option value="13">Kathisma 13 — Psalms 91–100 LXX (Psalms 92–101 BSB)</option>
-              <option value="14">Kathisma 14 — Psalms 101–104 LXX (Psalms 102–105 BSB)</option>
-              <option value="15">Kathisma 15 — Psalms 105–108 LXX (Psalms 106–109 BSB)</option>
-              <option value="16">Kathisma 16 — Psalms 109–117 LXX (Psalms 110–118 BSB)</option>
-              <option value="17">Kathisma 17 — Psalm 118 LXX (Psalm 119 BSB)</option>
-              <option value="18">Kathisma 18 — Psalms 119–133 LXX (Psalms 120–134 BSB)</option>
-              <option value="19">Kathisma 19 — Psalms 134–142 LXX (Psalms 135–143 BSB)</option>
-              <option value="20">Kathisma 20 — Psalms 143–150 LXX (Psalms 144–150 BSB)</option>
-                </select>
-                <p class="hint">The Psalter cycles independently every 20 days.</p>
-              </div>
-            </div>
-            <div class="btn-row">
-              <button type="submit" class="button">Save start date</button>
-              <button type="button" id="plan-clear" class="button button-secondary" hidden>Clear start date</button>
-            </div>
-            <p id="plan-status" class="hint" role="status"></p>
-          </form>
-        </details>
-
-        <nav class="quick-links" aria-label="Reading lists">
-          <a href="days/index.html">All 89 days</a>
-          <a href="kathismata/index.html">All 20 kathismata</a>
-          <a href="notes.html">My notes</a>
-          <a class="web-only" href="days/all.html">Full single-page text</a>
-        </nav>
-
-        <div class="offline-bar web-only">
-          <button type="button" id="offline-cache-btn" class="button button-secondary">Save all readings for offline use</button>
-          <p id="offline-status" class="hint" role="status"></p>
-        </div>
+        <figure class="hero-figure">
+          <div class="plate-frame">
+          <svg viewBox="0 0 420 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Optina Monastery Orthodox cross emblem">
+            <rect x="24" y="24" width="372" height="512" stroke="rgb(220, 184, 104)" stroke-width="1.6" opacity="0.88"/>
+            <rect x="34" y="34" width="352" height="492" stroke="rgb(220, 184, 104)" stroke-width="0.9" opacity="0.55"/>
+            <g fill="rgb(220, 184, 104)">
+              <rect x="20" y="20" width="8" height="8" transform="rotate(45 24 24)"/>
+              <rect x="392" y="20" width="8" height="8" transform="rotate(45 396 24)"/>
+              <rect x="20" y="532" width="8" height="8" transform="rotate(45 24 536)"/>
+              <rect x="392" y="532" width="8" height="8" transform="rotate(45 396 536)"/>
+            </g>
+            <text x="210" y="96" text-anchor="middle" fill="rgb(220, 184, 104)" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="4">OPTINA MONASTERY</text>
+            <g stroke="rgb(232, 202, 130)" stroke-linecap="round" stroke-width="5.2">
+              <line x1="210" y1="150" x2="210" y2="368"/>
+              <line x1="179" y1="178" x2="241" y2="178"/>
+              <line x1="146" y1="218" x2="274" y2="218"/>
+              <line x1="174" y1="305" x2="246" y2="322"/>
+            </g>
+            <g opacity="0.82">
+              <line x1="118" y1="422" x2="188" y2="422" stroke="rgb(220, 184, 104)" stroke-width="1"/>
+              <rect x="205" y="417" width="10" height="10" fill="rgb(220, 184, 104)" transform="rotate(45 210 422)"/>
+              <line x1="232" y1="422" x2="302" y2="422" stroke="rgb(220, 184, 104)" stroke-width="1"/>
+            </g>
+            <text x="210" y="468" text-anchor="middle" fill="rgb(246, 236, 218)" font-family="Newsreader, Georgia, serif" font-style="italic" font-size="18">89 Days · 20 Kathismata</text>
+            <text x="210" y="496" text-anchor="middle" fill="rgba(246, 236, 218, 0.72)" font-family="Inter, sans-serif" font-size="10" letter-spacing="2.4">BEREAN STANDARD BIBLE</text>
+          </svg>
+          </div>
+          <figcaption class="hero-caption">The Optina Monastery rule reads the entire New Testament every 89 days and the Psalter every 20 days on two independent cycles.</figcaption>
+        </figure>
       </section>
 
-      <section aria-labelledby="rule-heading">
-        <h2 id="rule-heading">The Rule</h2>
-        <p class="intro">The Optina Monastery rule is a daily reading of Scripture. The New Testament is read straight through every 89 days, four times a year, and the Psalter more than once a month.</p>
-        <ol class="rule">
-          <li><strong>One chapter of the Gospels</strong> — Matthew through John in order, one chapter each day.</li>
-          <li><strong>Two chapters of the Apostol</strong> — Acts through Revelation in order. The last seven chapters of Revelation are read together on Day 83; Days 84–89 finish John while the Apostol is complete.</li>
-          <li><strong>One Kathisma of the Psalter</strong> — the twenty divisions of the Psalms, cycling every 20 days independently of the 89-day New Testament cycle. Traditional Septuagint (LXX) psalm numbers are shown alongside the Berean Standard Bible (BSB) numbers.</li>
-        </ol>
+      <section class="story-strip" aria-label="The three parts of the rule">
+        <article class="story-col">
+          <p class="kicker">01 · Gospels</p>
+          <h2>One chapter daily</h2>
+          <p>Matthew through John in order, one chapter each day—completing all four Gospels every 89 days, four times a year.</p>
+        </article>
+        <article class="story-col">
+          <p class="kicker">02 · Apostol</p>
+          <h2>Two chapters daily</h2>
+          <p>Acts through Revelation in order. Revelation 16–22 is read together on Day 83; Days 84–89 finish John while the Apostol is complete.</p>
+        </article>
+        <article class="story-col">
+          <p class="kicker">03 · Psalter</p>
+          <h2>One kathisma daily</h2>
+          <p>Twenty traditional divisions cycling every 20 days independently of the New Testament, with Septuagint (LXX) and BSB psalm numbers shown together.</p>
+        </article>
       </section>
-
-    <div class="ornament" aria-hidden="true"><span></span><span></span><span></span></div>
 
       <section aria-labelledby="psalter-heading">
-        <h2 id="psalter-heading">The Twenty Kathismata</h2>
-        <p class="kathisma-note">Traditional Septuagint (LXX) psalm numbering with Berean Standard Bible (BSB) equivalents</p>
+        <div class="section-head">
+          <h2 id="psalter-heading">The Twenty Kathismata</h2>
+          <p class="section-note">Septuagint (LXX) numbering with BSB equivalents</p>
+        </div>
         <ol class="kathismata">
           <li><a href="kathismata/kathisma-1.html"><strong>K1</strong><span>Psalms 1–8</span></a></li>
-          <li><a href="kathismata/kathisma-2.html"><strong>K2</strong><span>Psalms 9–16 <span class="bsb-num">(Psalms 9–17 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-3.html"><strong>K3</strong><span>Psalms 17–23 <span class="bsb-num">(Psalms 18–24 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-4.html"><strong>K4</strong><span>Psalms 24–31 <span class="bsb-num">(Psalms 25–32 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-5.html"><strong>K5</strong><span>Psalms 32–36 <span class="bsb-num">(Psalms 33–37 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-6.html"><strong>K6</strong><span>Psalms 37–45 <span class="bsb-num">(Psalms 38–46 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-7.html"><strong>K7</strong><span>Psalms 46–54 <span class="bsb-num">(Psalms 47–55 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-8.html"><strong>K8</strong><span>Psalms 55–63 <span class="bsb-num">(Psalms 56–64 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-9.html"><strong>K9</strong><span>Psalms 64–69 <span class="bsb-num">(Psalms 65–70 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-10.html"><strong>K10</strong><span>Psalms 70–76 <span class="bsb-num">(Psalms 71–77 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-11.html"><strong>K11</strong><span>Psalms 77–84 <span class="bsb-num">(Psalms 78–85 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-12.html"><strong>K12</strong><span>Psalms 85–90 <span class="bsb-num">(Psalms 86–91 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-13.html"><strong>K13</strong><span>Psalms 91–100 <span class="bsb-num">(Psalms 92–101 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-14.html"><strong>K14</strong><span>Psalms 101–104 <span class="bsb-num">(Psalms 102–105 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-15.html"><strong>K15</strong><span>Psalms 105–108 <span class="bsb-num">(Psalms 106–109 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-16.html"><strong>K16</strong><span>Psalms 109–117 <span class="bsb-num">(Psalms 110–118 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-17.html"><strong>K17</strong><span>Psalm 118 <span class="bsb-num">(Psalm 119 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-18.html"><strong>K18</strong><span>Psalms 119–133 <span class="bsb-num">(Psalms 120–134 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-19.html"><strong>K19</strong><span>Psalms 134–142 <span class="bsb-num">(Psalms 135–143 BSB)</span></span></a></li>
-          <li><a href="kathismata/kathisma-20.html"><strong>K20</strong><span>Psalms 143–150 <span class="bsb-num">(Psalms 144–150 BSB)</span></span></a></li>
+          <li><a href="kathismata/kathisma-2.html"><strong>K2</strong><span>Psalms 9–16<span class="bsb-num">Psalms 9–17 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-3.html"><strong>K3</strong><span>Psalms 17–23<span class="bsb-num">Psalms 18–24 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-4.html"><strong>K4</strong><span>Psalms 24–31<span class="bsb-num">Psalms 25–32 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-5.html"><strong>K5</strong><span>Psalms 32–36<span class="bsb-num">Psalms 33–37 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-6.html"><strong>K6</strong><span>Psalms 37–45<span class="bsb-num">Psalms 38–46 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-7.html"><strong>K7</strong><span>Psalms 46–54<span class="bsb-num">Psalms 47–55 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-8.html"><strong>K8</strong><span>Psalms 55–63<span class="bsb-num">Psalms 56–64 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-9.html"><strong>K9</strong><span>Psalms 64–69<span class="bsb-num">Psalms 65–70 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-10.html"><strong>K10</strong><span>Psalms 70–76<span class="bsb-num">Psalms 71–77 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-11.html"><strong>K11</strong><span>Psalms 77–84<span class="bsb-num">Psalms 78–85 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-12.html"><strong>K12</strong><span>Psalms 85–90<span class="bsb-num">Psalms 86–91 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-13.html"><strong>K13</strong><span>Psalms 91–100<span class="bsb-num">Psalms 92–101 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-14.html"><strong>K14</strong><span>Psalms 101–104<span class="bsb-num">Psalms 102–105 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-15.html"><strong>K15</strong><span>Psalms 105–108<span class="bsb-num">Psalms 106–109 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-16.html"><strong>K16</strong><span>Psalms 109–117<span class="bsb-num">Psalms 110–118 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-17.html"><strong>K17</strong><span>Psalm 118<span class="bsb-num">Psalm 119 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-18.html"><strong>K18</strong><span>Psalms 119–133<span class="bsb-num">Psalms 120–134 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-19.html"><strong>K19</strong><span>Psalms 134–142<span class="bsb-num">Psalms 135–143 BSB</span></span></a></li>
+          <li><a href="kathismata/kathisma-20.html"><strong>K20</strong><span>Psalms 143–150<span class="bsb-num">Psalms 144–150 BSB</span></span></a></li>
         </ol>
       </section>
+
+      <div class="offline-bar web-only">
+        <button type="button" id="offline-cache-btn" class="button button-secondary">Save all readings offline</button>
+        <p id="offline-status" class="hint" role="status">Pre-cache all 89 days and 20 kathismata in this browser.</p>
+      </div>
     </main>
 
     <footer>
@@ -269,7 +305,7 @@
       <p>Start date, progress, notes, and theme stay on this device.</p>
     </footer>
   </div>
-  <script src="data/plan-meta.js?v=3"></script>
-  <script src="reader.js?v=3"></script>
+  <script src="data/plan-meta.js?v=4"></script>
+  <script src="reader.js?v=4"></script>
 </body>
 </html>

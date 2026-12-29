@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
     private static final String START_URL = "https://" + APP_HOST + "/index.html";
     private static final String PREFS_NAME = "optina_prefs";
     private static final String KEY_THEME = "theme";
-    private static final int COLOR_LIGHT_BG = 0xFFF3EADC;
+    private static final int COLOR_LIGHT_BG = 0xFFF6F1E7;
     private static final int COLOR_OLED_BG = Color.BLACK;
 
     private FrameLayout rootLayout;

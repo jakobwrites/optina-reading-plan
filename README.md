@@ -34,4 +34,4 @@ python3 scripts/build_site.py
 
 ## Fonts
 
-EB Garamond and Crimson Text are bundled locally under the SIL Open Font License (`fonts/OFL-EBGaramond.txt`, `fonts/OFL-CrimsonText.txt`).
+Cormorant Garamond, Newsreader, and Inter are bundled locally in `fonts/` under the SIL Open Font License so both the site and APK work offline without calling out to external servers.

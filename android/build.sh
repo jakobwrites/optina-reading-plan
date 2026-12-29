@@ -29,8 +29,8 @@ echo "==> Linking resources & assets with aapt2"
   --java "${BUILD}/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 35 \
-  --version-code 2 \
-  --version-name "1.1.0" \
+  --version-code 3 \
+  --version-name "1.2.0" \
   -R "${BUILD}/res_compiled/res.zip" \
   --auto-add-overlay
 
