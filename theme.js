@@ -102,6 +102,8 @@
     var sun = svgEl('svg', {
       'class': 'theme-icon theme-icon-sun',
       viewBox: '0 0 24 24',
+      width: '14',
+      height: '14',
       focusable: 'false'
     });
     sun.appendChild(svgEl('circle', { cx: '12', cy: '12', r: '4.2' }));
@@ -112,6 +114,8 @@
     var moon = svgEl('svg', {
       'class': 'theme-icon theme-icon-moon',
       viewBox: '0 0 24 24',
+      width: '14',
+      height: '14',
       focusable: 'false'
     });
     moon.appendChild(svgEl('path', {

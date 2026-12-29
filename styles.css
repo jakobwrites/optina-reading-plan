@@ -80,6 +80,17 @@
   --display: "EB Garamond", Palatino, "Palatino Linotype", Georgia, serif;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--parchment);
+  color-scheme: light;
+}
+
 html[data-theme="dark"] {
   color-scheme: dark;
   --burgundy: #de6b78;
@@ -138,17 +149,6 @@ html[data-theme="dark"] {
 
 html[data-theme="dark"] .notes textarea {
   background: var(--field-bg);
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  background: var(--parchment);
-  color-scheme: light;
 }
 
 body {
