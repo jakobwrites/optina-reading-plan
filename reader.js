@@ -767,11 +767,11 @@
         './',
         'index.html',
         'notes.html',
-        'styles.css?v=5',
-        'theme.js?v=5',
-        'reader.js?v=5',
-        'share.js?v=5',
-        'data/plan-meta.js?v=5',
+        'styles.css?v=6',
+        'theme.js?v=6',
+        'reader.js?v=6',
+        'share.js?v=6',
+        'data/plan-meta.js?v=6',
         'favicon.svg',
         'days/index.html',
         'kathismata/index.html'
@@ -779,7 +779,7 @@
       for (var d = 1; d <= 89; d++) urls.push('days/day-' + d + '.html');
       for (var k = 1; k <= 20; k++) urls.push('kathismata/kathisma-' + k + '.html');
 
-      caches.open('optina-reader-v5').then(function (cache) {
+      caches.open('optina-reader-v6').then(function (cache) {
         var done = 0;
         var failed = 0;
         function next(idx) {

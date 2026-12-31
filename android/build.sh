@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-SDK="${ANDROID_SDK_ROOT:-/opt/android-sdk}"
+SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/opt/android-sdk}}"
 BT="${SDK}/build-tools/35.0.0"
 ANDROID_JAR="${SDK}/platforms/android-35/android.jar"
 
@@ -29,8 +29,8 @@ echo "==> Linking resources & assets with aapt2"
   --java "${BUILD}/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 35 \
-  --version-code 4 \
-  --version-name "1.3.0" \
+  --version-code 5 \
+  --version-name "1.3.1" \
   -R "${BUILD}/res_compiled/res.zip" \
   --auto-add-overlay
 

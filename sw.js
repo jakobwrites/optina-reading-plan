@@ -1,14 +1,14 @@
 /* Lightweight cache-first Service Worker for offline Optina Rule reading. */
-const CACHE_NAME = 'optina-reader-v5';
+const CACHE_NAME = 'optina-reader-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
   './notes.html',
-  './styles.css?v=5',
-  './theme.js?v=5',
-  './reader.js?v=5',
-  './share.js?v=5',
-  './data/plan-meta.js?v=5',
+  './styles.css?v=6',
+  './theme.js?v=6',
+  './reader.js?v=6',
+  './share.js?v=6',
+  './data/plan-meta.js?v=6',
   './favicon.svg',
   './manifest.webmanifest',
   './days/index.html',

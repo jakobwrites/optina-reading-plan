@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTURE_PATH = ROOT / "data" / "scripture.json"
-ASSET_VER = "5"
+ASSET_VER = "6"
 
 CROSS_MARK = """<svg class="masthead-cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
             <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">

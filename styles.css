@@ -72,6 +72,7 @@
 html {
   background: var(--paper);
   color-scheme: light;
+  overflow-x: clip;
 }
 
 html[data-font-size="xs"] { --reading-scale: 0.9; }
@@ -157,6 +158,7 @@ body {
   font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.55;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   padding:
     max(0.75rem, env(safe-area-inset-top))
@@ -580,6 +582,10 @@ a {
   gap: 0.85rem;
 }
 
+.field {
+  min-width: 0;
+}
+
 label {
   display: block;
   margin-bottom: 0.3rem;
@@ -595,6 +601,8 @@ input,
 select,
 textarea {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: 46px;
   padding: 0.48rem 0.7rem;
   border: 1px solid var(--rule);
@@ -604,6 +612,10 @@ textarea {
   font-family: var(--font-sans);
   font-size: 0.95rem;
   accent-color: var(--accent);
+}
+
+select {
+  text-overflow: ellipsis;
 }
 
 .hint {
@@ -875,6 +887,7 @@ textarea {
   background: var(--shade);
   border: 1px solid var(--rule);
   border-radius: 2px;
+  max-width: 100%;
 }
 
 .kathisma-switcher label {
@@ -882,8 +895,10 @@ textarea {
 }
 
 .kathisma-switcher select {
-  width: auto;
-  flex: 1 1 14rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  flex: 1 1 12rem;
   min-height: 44px;
 }
 
@@ -1330,6 +1345,11 @@ footer a {
     grid-template-columns: 1fr;
   }
 
+  .reading .verse {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
   footer {
     flex-direction: column;
     align-items: flex-start;
@@ -1453,11 +1473,16 @@ html[data-theme="dark"] .reading .verse.verse-selected {
 .share-modal {
   position: fixed;
   inset: 0;
+  width: 100%;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
   z-index: 60;
   background: rgba(0, 0, 0, 0.82);
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   padding:
     max(0.5rem, env(safe-area-inset-top))
     max(0.5rem, env(safe-area-inset-right))
@@ -1471,21 +1496,25 @@ html[data-theme="dark"] .reading .verse.verse-selected {
 
 .share-sheet {
   width: min(32rem, 100%);
+  max-width: 100%;
   max-height: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   background: rgb(20, 19, 18);
   color: rgb(245, 242, 236);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 18px;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 .share-top {
   display: grid;
-  grid-template-columns: 44px 1fr 44px;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
   align-items: center;
-  padding: 0.7rem 0.9rem;
+  flex-shrink: 0;
+  padding: 0.6rem 0.85rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -1529,20 +1558,23 @@ html[data-theme="dark"] .reading .verse.verse-selected {
 
 .share-stage {
   flex: 1 1 auto;
-  min-height: 11rem;
+  min-width: 0;
+  min-height: 8.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.15rem 1rem;
+  padding: 0.85rem;
   overflow: hidden;
 }
 
 .share-canvas {
   display: block;
+  min-width: 0;
   max-width: 100%;
-  max-height: 44svh;
+  max-height: 36dvh;
   width: auto;
   height: auto;
+  object-fit: contain;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
 }
 
@@ -1550,8 +1582,9 @@ html[data-theme="dark"] .reading .verse.verse-selected {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem 1rem 1rem;
+  flex-shrink: 0;
+  gap: 0.55rem;
+  padding: 0.65rem 0.75rem 0.85rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -1563,7 +1596,8 @@ html[data-theme="dark"] .reading .verse.verse-selected {
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  max-width: 100%;
+  gap: 0.4rem;
 }
 
 .share-ratio-btn {
