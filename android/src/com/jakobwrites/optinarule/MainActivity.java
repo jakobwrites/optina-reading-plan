@@ -2,6 +2,7 @@ package com.jakobwrites.optinarule;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
+import android.content.ClipData;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
@@ -10,6 +11,7 @@ import android.graphics.Insets;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.util.Base64;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
@@ -26,6 +28,8 @@ import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 
 import java.io.ByteArrayInputStream;
+import java.io.File;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -255,6 +259,42 @@ public class MainActivity extends Activity {
                         startActivity(Intent.createChooser(send, title != null ? title : "Share notes"));
                     } catch (ActivityNotFoundException ignored) {
                         /* No share target available. */
+                    }
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void shareImage(final String base64Png, final String filename, final String caption) {
+            if (base64Png == null || base64Png.isEmpty()) return;
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        byte[] bytes = Base64.decode(base64Png, Base64.DEFAULT);
+                        File shareDir = new File(getCacheDir(), "share");
+                        if (!shareDir.exists()) {
+                            shareDir.mkdirs();
+                        }
+                        String safeName = (filename != null && filename.matches("[a-zA-Z0-9._-]+\\.png"))
+                                ? filename
+                                : "optina-verse.png";
+                        File outFile = new File(shareDir, safeName);
+                        try (FileOutputStream fos = new FileOutputStream(outFile)) {
+                            fos.write(bytes);
+                        }
+                        Uri contentUri = Uri.parse("content://" + ShareImageProvider.AUTHORITY + "/" + safeName);
+                        Intent send = new Intent(Intent.ACTION_SEND);
+                        send.setType("image/png");
+                        send.putExtra(Intent.EXTRA_STREAM, contentUri);
+                        if (caption != null && !caption.isEmpty()) {
+                            send.putExtra(Intent.EXTRA_TEXT, caption);
+                        }
+                        send.setClipData(ClipData.newRawUri("Optina verse card", contentUri));
+                        send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                        startActivity(Intent.createChooser(send, "Share verse card"));
+                    } catch (Exception ignored) {
+                        /* Failed to decode or share image. */
                     }
                 }
             });

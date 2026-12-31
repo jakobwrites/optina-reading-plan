@@ -61,6 +61,7 @@ def copy_assets() -> None:
         "styles.css",
         "theme.js",
         "reader.js",
+        "share.js",
         "favicon.svg",
     ]
     for name in root_files:

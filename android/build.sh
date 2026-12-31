@@ -29,8 +29,8 @@ echo "==> Linking resources & assets with aapt2"
   --java "${BUILD}/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 35 \
-  --version-code 3 \
-  --version-name "1.2.0" \
+  --version-code 4 \
+  --version-name "1.3.0" \
   -R "${BUILD}/res_compiled/res.zip" \
   --auto-add-overlay
 
@@ -39,6 +39,7 @@ javac --release 11 \
   -classpath "${ANDROID_JAR}" \
   -d "${BUILD}/obj" \
   "${ROOT}/src/com/jakobwrites/optinarule/MainActivity.java" \
+  "${ROOT}/src/com/jakobwrites/optinarule/ShareImageProvider.java" \
   $(find "${BUILD}/gen" -name '*.java')
 
 echo "==> Converting bytecode to DEX with d8"

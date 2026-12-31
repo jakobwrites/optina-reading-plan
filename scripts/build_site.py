@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTURE_PATH = ROOT / "data" / "scripture.json"
-ASSET_VER = "4"
+ASSET_VER = "5"
 
 CROSS_MARK = """<svg class="masthead-cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
             <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
@@ -402,6 +402,7 @@ def build_day_page(day: dict, kathismata: list[dict]) -> str:
         "  </div>\n"
         f'  <script src="../data/plan-meta.js?v={ASSET_VER}"></script>\n'
         f'  <script src="../reader.js?v={ASSET_VER}"></script>\n'
+        f'  <script src="../share.js?v={ASSET_VER}"></script>\n'
         "</body>\n"
         "</html>\n"
     )
@@ -526,6 +527,7 @@ def build_kathisma_page(k: dict) -> str:
         "    </footer>\n"
         "  </div>\n"
         f'  <script src="../reader.js?v={ASSET_VER}"></script>\n'
+        f'  <script src="../share.js?v={ASSET_VER}"></script>\n'
         "</body>\n"
         "</html>\n"
     )
