@@ -2,7 +2,7 @@
 
 An offline-ready daily Scripture reader for the Optina Monastery rule:
 
-- **New Testament (89-day cycle):** one chapter of the Gospels and two chapters of the Apostol each day (Revelation 16–22 on Day 83; Days 84–89 finish John).
+- **New Testament (89-day cycle):** one chapter of the Gospels each day and two chapters of the Apostol through Day 82, then Revelation 16–22 one chapter per day on Days 83–89 so both finish together.
 - **Psalter (20-day cycle):** one kathisma each day, cycling independently of the 89-day New Testament cycle.
 
 ## Features

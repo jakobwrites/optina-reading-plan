@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTURE_PATH = ROOT / "data" / "scripture.json"
-ASSET_VER = "6"
+ASSET_VER = "7"
 
 CROSS_MARK = """<svg class="masthead-cross" viewBox="0 0 64 104" aria-hidden="true" focusable="false">
             <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
@@ -241,7 +241,7 @@ def build_home(days: list[dict], kathismata: list[dict]) -> str:
         '        <article class="story-col">\n'
         '          <p class="kicker">02 · Apostol</p>\n'
         "          <h2>Two chapters daily</h2>\n"
-        "          <p>Acts through Revelation in order. Revelation 16–22 is read together on Day 83; Days 84–89 finish John while the Apostol is complete.</p>\n"
+        "          <p>Acts through Revelation in order—two chapters each day through Day 82, then one chapter of Revelation daily on Days 83–89 so the Gospels and Apostol finish together.</p>\n"
         "        </article>\n"
         '        <article class="story-col">\n'
         '          <p class="kicker">03 · Psalter</p>\n'
@@ -325,9 +325,9 @@ def build_day_page(day: dict, kathismata: list[dict]) -> str:
 
     gospel_html = render_chapters(day["gospelChapters"], single_chapter_omit_h3=True)
     if day["apostolChapters"]:
-        apostol_html = render_chapters(day["apostolChapters"], single_chapter_omit_h3=False)
+        apostol_html = render_chapters(day["apostolChapters"], single_chapter_omit_h3=True)
     else:
-        apostol_html = '<p class="apostol-done">The Apostol cycle finished on Day 83. Continue with the Gospel and Psalter through Day 89.</p>'
+        apostol_html = '<p class="apostol-done">Apostol complete.</p>'
 
     psalter_body = render_chapters(k["chapters"], single_chapter_omit_h3=False, use_display_title=True)
     k_label = kathisma_range_label(k)
@@ -546,7 +546,7 @@ def build_all_html(days: list[dict], kathismata: list[dict]) -> str:
         k_label = kathisma_range_label(k)
         gospel_html = render_chapters(d["gospelChapters"], single_chapter_omit_h3=True)
         if d["apostolChapters"]:
-            apostol_html = render_chapters(d["apostolChapters"], single_chapter_omit_h3=False)
+            apostol_html = render_chapters(d["apostolChapters"], single_chapter_omit_h3=True)
         else:
             apostol_html = '<p class="apostol-done">Apostol complete.</p>'
         psalter_html = render_chapters(k["chapters"], single_chapter_omit_h3=False, use_display_title=True)
